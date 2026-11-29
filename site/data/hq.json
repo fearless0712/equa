@@ -1,0 +1,1536 @@
+{
+ "about": "EQUA司令塔の公開データ。公開済みの記録から自動で作成。",
+ "today": "2026-11-30",
+ "built": "2026-11-30 00:40",
+ "operator": [
+  "Eternal Philosophy",
+  "EQUA",
+  "MisaNeco Works"
+ ],
+ "channels": [
+  "ブログ",
+  "無料ツール",
+  "note",
+  "Qiita",
+  "はてな",
+  "X",
+  "Threads",
+  "Instagram",
+  "EQUAサイト"
+ ],
+ "published": {
+  "today": 0,
+  "total": 211,
+  "kinds_today": {
+   "ブログ": 0,
+   "無料ツール": 0,
+   "note": 0,
+   "Qiita": 0,
+   "はてな": 0,
+   "X": 0,
+   "Threads": 0,
+   "Instagram": 0,
+   "EQUAサイト": 0
+  },
+  "kinds_all": {
+   "ブログ": 72,
+   "無料ツール": 32,
+   "note": 67,
+   "Qiita": 17,
+   "はてな": 14,
+   "X": 0,
+   "Threads": 4,
+   "Instagram": 3,
+   "EQUAサイト": 2
+  },
+  "week": [
+   {
+    "d": "2026-11-24",
+    "n": 0
+   },
+   {
+    "d": "2026-11-25",
+    "n": 0
+   },
+   {
+    "d": "2026-11-26",
+    "n": 0
+   },
+   {
+    "d": "2026-11-27",
+    "n": 1
+   },
+   {
+    "d": "2026-11-28",
+    "n": 1
+   },
+   {
+    "d": "2026-11-29",
+    "n": 1
+   },
+   {
+    "d": "2026-11-30",
+    "n": 0
+   }
+  ],
+  "today_items": []
+ },
+ "log": [
+  {
+   "d": "10/31",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『87壁紙（クロス）の必要な長さの計算方法』"
+  },
+  {
+   "d": "11/1",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『実録Day18（有料）』"
+  },
+  {
+   "d": "11/1",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『生コン量とミキサー車（無料）』"
+  },
+  {
+   "d": "11/1",
+   "t": null,
+   "kind": "はてな",
+   "s": "はてな公開『はてな 生コンの量、厚みをcmのまま』"
+  },
+  {
+   "d": "11/1",
+   "t": null,
+   "kind": "無料ツール",
+   "s": "無料ツール公開『フリーランス・個人事業主スタジオ（見本）』"
+  },
+  {
+   "d": "11/1",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『床タイルの必要枚数（無料）』"
+  },
+  {
+   "d": "11/2",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『実録Day19（有料）』"
+  },
+  {
+   "d": "11/2",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『足場の面積（無料）』"
+  },
+  {
+   "d": "11/2",
+   "t": null,
+   "kind": "はてな",
+   "s": "はてな公開『はてな 足場の面積』"
+  },
+  {
+   "d": "11/2",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『在庫日数（無料）』"
+  },
+  {
+   "d": "11/3",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『実録Day20（有料）』"
+  },
+  {
+   "d": "11/3",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『粗利率から売値（無料）』"
+  },
+  {
+   "d": "11/3",
+   "t": null,
+   "kind": "はてな",
+   "s": "はてな公開『はてな 外壁塗装の見積書の項目と単位』"
+  },
+  {
+   "d": "11/3",
+   "t": null,
+   "kind": "Qiita",
+   "s": "Qiita公開『動画にオープニングを足す（ffmpeg）』"
+  },
+  {
+   "d": "11/3",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『AIに頼むときの止める所（無料）』"
+  },
+  {
+   "d": "11/4",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『実録Day21』"
+  },
+  {
+   "d": "11/4",
+   "t": null,
+   "kind": "Qiita",
+   "s": "Qiita公開『YouTube Data APIで予約投稿（Python）』"
+  },
+  {
+   "d": "11/4",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『見られる題材と売る物のずれ（無料）』"
+  },
+  {
+   "d": "11/4",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『加重平均（SUMPRODUCT）』"
+  },
+  {
+   "d": "11/4",
+   "t": null,
+   "kind": "無料ツール",
+   "s": "英語ツール公開『Drawdown recovery calculator（英語）』"
+  },
+  {
+   "d": "11/4",
+   "t": null,
+   "kind": "ブログ",
+   "s": "英語ブログ公開『drawdown recovery table』"
+  },
+  {
+   "d": "11/4",
+   "t": null,
+   "kind": "無料ツール",
+   "s": "英語ツール公開『Trading Studio 英語見本』"
+  },
+  {
+   "d": "11/5",
+   "t": null,
+   "kind": "無料ツール",
+   "s": "無料ツール公開『作り変えの案内（御社向け）』"
+  },
+  {
+   "d": "11/5",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『石膏ボードの枚数』"
+  },
+  {
+   "d": "11/5",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『砕石のトン数』"
+  },
+  {
+   "d": "11/5",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『減価償却の月割り』"
+  },
+  {
+   "d": "11/5",
+   "t": null,
+   "kind": "はてな",
+   "s": "はてな公開『年の途中で買ったパソコンの減価償却』"
+  },
+  {
+   "d": "11/6",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『スマホが急につながらないとき』"
+  },
+  {
+   "d": "11/7",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『Excelの日付が数字になる』"
+  },
+  {
+   "d": "11/8",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『実録Day22-26（有料）』"
+  },
+  {
+   "d": "11/9",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『当たり1%のくじを100回引いたら』"
+  },
+  {
+   "d": "11/9",
+   "t": null,
+   "kind": "Qiita",
+   "s": "Qiita公開『同じ動画を2回アップロードしないための小さなガード』"
+  },
+  {
+   "d": "11/9",
+   "t": null,
+   "kind": "はてな",
+   "s": "はてな公開『1TB買ったのにパソコンでは931GB？』"
+  },
+  {
+   "d": "11/10",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『売値と粗利の計算表の作り方』"
+  },
+  {
+   "d": "11/10",
+   "t": null,
+   "kind": "Qiita",
+   "s": "Qiita公開『ランダムな4桁の番号は何人でかぶるか』"
+  },
+  {
+   "d": "11/10",
+   "t": null,
+   "kind": "はてな",
+   "s": "はてな公開『投資信託の手数料、年1%と0.1%の差は30年でいくら？』"
+  },
+  {
+   "d": "11/11",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『1TBなのに931GB』"
+  },
+  {
+   "d": "11/12",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『USBに4GB以上のファイルがコピーできない原因と直し方』"
+  },
+  {
+   "d": "11/13",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『128GBのスマホで実際に使える容量は？』"
+  },
+  {
+   "d": "11/14",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『スマホを毎日充電すると1年で何回分』"
+  },
+  {
+   "d": "11/14",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『1Gbpsの光回線なら1GBは何秒』"
+  },
+  {
+   "d": "11/15",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『実録Day27-32』"
+  },
+  {
+   "d": "11/15",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『8Kテレビは何倍』"
+  },
+  {
+   "d": "11/15",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『99%見抜く警告の本当の確率』"
+  },
+  {
+   "d": "11/15",
+   "t": null,
+   "kind": "Qiita",
+   "s": "Qiita公開『Threads API でリンクのクリック数を取る』"
+  },
+  {
+   "d": "11/16",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『値段そのままで量が1割減ったら何%の値上げ』"
+  },
+  {
+   "d": "11/16",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『クーポン2枚、使う順番で払う金額は変わる？』"
+  },
+  {
+   "d": "11/17",
+   "t": null,
+   "kind": "Qiita",
+   "s": "Qiita公開『IGリールの合言葉コメントへ自動DM（Webhook）』"
+  },
+  {
+   "d": "11/17",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『3個買うと1個無料は何%引き』"
+  },
+  {
+   "d": "11/17",
+   "t": null,
+   "kind": "EQUAサイト",
+   "s": "EQUAサイト公開『業種から選ぶ』"
+  },
+  {
+   "d": "11/18",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『USBの速さは何で決まる』"
+  },
+  {
+   "d": "11/18",
+   "t": null,
+   "kind": "Qiita",
+   "s": "Qiita公開『GA4でLINEボタンのクリックと相談欄の表示を数える』"
+  },
+  {
+   "d": "11/19",
+   "t": null,
+   "kind": "はてな",
+   "s": "はてな公開『手数料10%のお店で「粗利30%」を残す売値は？』"
+  },
+  {
+   "d": "11/20",
+   "t": null,
+   "kind": "はてな",
+   "s": "はてな公開『大きいサイズのほうが安い？「100mlあたり」で比べる』"
+  },
+  {
+   "d": "11/21",
+   "t": null,
+   "kind": "はてな",
+   "s": "はてな公開『家賃と更新料の月あたり』"
+  },
+  {
+   "d": "11/22",
+   "t": null,
+   "kind": "はてな",
+   "s": "はてな公開『雨の予備日（20日＋3割では足りない）』"
+  },
+  {
+   "d": "11/23",
+   "t": null,
+   "kind": "無料ツール",
+   "s": "無料ツール公開『ウィジェット見本JSON（AIの残り・架空の値・クロール除外）』"
+  },
+  {
+   "d": "11/27",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『121ブラックフライデーの偽通販サイト、見分け方』"
+  },
+  {
+   "d": "11/28",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『122送ったメールが相手の迷惑メールに入るのはなぜ？SPF・DKIM・DMARC』"
+  },
+  {
+   "d": "11/29",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『123SDカードが書き込み禁止で解除できないときは？ロックスイッチの仕組み』"
+  }
+ ],
+ "queue": {
+  "total": 0,
+  "by_channel": {
+   "Threads": 0,
+   "X": 0,
+   "Instagram": 0
+  },
+  "by_day": []
+ },
+ "products": {
+  "total": 16,
+  "by_industry": [
+   {
+    "g": "建設",
+    "n": 10
+   },
+   {
+    "g": "車屋・バイク屋",
+    "n": 6
+   }
+  ]
+ },
+ "v": 2,
+ "schedule": {
+  "depts": [
+   {
+    "id": "sns",
+    "ja": "SNS部",
+    "en": "Social"
+   },
+   {
+    "id": "studio",
+    "ja": "制作部",
+    "en": "Studio"
+   },
+   {
+    "id": "biz",
+    "ja": "営業部",
+    "en": "Sales"
+   },
+   {
+    "id": "dev",
+    "ja": "開発部",
+    "en": "Development"
+   },
+   {
+    "id": "pr",
+    "ja": "広報部",
+    "en": "Publishing"
+   },
+   {
+    "id": "admin",
+    "ja": "管理部",
+    "en": "Operations"
+   }
+  ],
+  "jobs": [
+   {
+    "id": "line",
+    "dept": "biz",
+    "ja": "LINEの新着確認",
+    "en": "Check new LINE messages",
+    "times": [
+     "07:27",
+     "08:27",
+     "09:27",
+     "10:27",
+     "11:27",
+     "12:27",
+     "13:27",
+     "14:27",
+     "15:27",
+     "16:27",
+     "17:27",
+     "18:27",
+     "19:27",
+     "20:27",
+     "21:27",
+     "22:27",
+     "23:27"
+    ],
+    "days": null,
+    "proof": null
+   },
+   {
+    "id": "daily",
+    "dept": "admin",
+    "ja": "日次の集計と司令塔の更新",
+    "en": "Daily tally & HQ refresh",
+    "times": [
+     "00:03"
+    ],
+    "days": null,
+    "proof": "hq"
+   },
+   {
+    "id": "sync",
+    "dept": "admin",
+    "ja": "データの同期",
+    "en": "Data sync",
+    "times": [
+     "02:37"
+    ],
+    "days": null,
+    "proof": null
+   },
+   {
+    "id": "tt_res",
+    "dept": "sns",
+    "ja": "TikTokの予約（3本）",
+    "en": "Schedule TikTok (3 videos)",
+    "times": [
+     "04:47"
+    ],
+    "days": null,
+    "proof": "tiktok_res"
+   },
+   {
+    "id": "tt_pub",
+    "dept": "sns",
+    "ja": "TikTok 公開",
+    "en": "TikTok goes live",
+    "times": [
+     "06:15",
+     "12:15",
+     "21:15"
+    ],
+    "days": null,
+    "proof": "tiktok"
+   },
+   {
+    "id": "yt_res",
+    "dept": "sns",
+    "ja": "YouTubeショートの予約（5本）",
+    "en": "Schedule YouTube Shorts (5)",
+    "times": [
+     "05:47"
+    ],
+    "days": null,
+    "proof": "yt_res"
+   },
+   {
+    "id": "yt_pub",
+    "dept": "sns",
+    "ja": "YouTubeショート 公開",
+    "en": "YouTube Short goes live",
+    "times": [
+     "07:37",
+     "10:37",
+     "12:37",
+     "15:37",
+     "18:37"
+    ],
+    "days": null,
+    "proof": "yt"
+   },
+   {
+    "id": "x_news",
+    "dept": "sns",
+    "ja": "Xのニュース解説",
+    "en": "X news explainer",
+    "times": [
+     "06:15"
+    ],
+    "days": null,
+    "proof": "x"
+   },
+   {
+    "id": "threads",
+    "dept": "sns",
+    "ja": "Threads 投稿",
+    "en": "Threads post",
+    "times": [
+     "06:15",
+     "12:15",
+     "17:15",
+     "21:15",
+     "23:15"
+    ],
+    "days": null,
+    "proof": "threads"
+   },
+   {
+    "id": "ig_reel",
+    "dept": "sns",
+    "ja": "Instagramリール",
+    "en": "Instagram Reel",
+    "times": [
+     "07:20",
+     "12:20",
+     "20:20"
+    ],
+    "days": null,
+    "proof": "ig"
+   },
+   {
+    "id": "note",
+    "dept": "studio",
+    "ja": "note 公開",
+    "en": "note article goes live",
+    "times": [
+     "08:40",
+     "15:40"
+    ],
+    "days": null,
+    "proof": "note"
+   },
+   {
+    "id": "pr_post",
+    "dept": "pr",
+    "ja": "Qiita・ブログ",
+    "en": "Qiita & blog",
+    "times": [
+     "10:13"
+    ],
+    "days": null,
+    "proof": "pr"
+   },
+   {
+    "id": "scout",
+    "dept": "biz",
+    "ja": "案件の巡回",
+    "en": "Project scouting",
+    "times": [
+     "13:47",
+     "19:47"
+    ],
+    "days": null,
+    "proof": null
+   },
+   {
+    "id": "sns_stats",
+    "dept": "admin",
+    "ja": "SNSの数字の集計",
+    "en": "Social stats tally",
+    "times": [
+     "23:41"
+    ],
+    "days": null,
+    "proof": null
+   },
+   {
+    "id": "long_make",
+    "dept": "studio",
+    "ja": "長い動画の制作",
+    "en": "Long video production",
+    "times": [
+     "01:07"
+    ],
+    "days": [
+     2,
+     6
+    ],
+    "proof": null
+   },
+   {
+    "id": "long_pub",
+    "dept": "studio",
+    "ja": "長い動画 公開",
+    "en": "Long video goes live",
+    "times": [
+     "18:07"
+    ],
+    "days": [
+     3
+    ],
+    "proof": "yt_long"
+   },
+   {
+    "id": "long_pub2",
+    "dept": "studio",
+    "ja": "長い動画 公開",
+    "en": "Long video goes live",
+    "times": [
+     "10:07"
+    ],
+    "days": [
+     0
+    ],
+    "proof": "yt_long"
+   },
+   {
+    "id": "weekly",
+    "dept": "admin",
+    "ja": "週のふりかえり",
+    "en": "Weekly review",
+    "times": [
+     "01:13"
+    ],
+    "days": [
+     0
+    ],
+    "proof": null
+   }
+  ]
+ },
+ "proof": {
+  "daily|00:03": "done",
+  "ig_reel|07:20": "queued",
+  "ig_reel|12:20": "queued"
+ },
+ "depts": [
+  {
+   "id": "sns",
+   "ja": "SNS部",
+   "en": "Social",
+   "sub_ja": "Threads・Instagram・X・TikTok・YouTube",
+   "sub_en": "Threads · Instagram · X · TikTok · YouTube",
+   "stats": [
+    {
+     "k": "threads",
+     "today": 0,
+     "total": 131
+    },
+    {
+     "k": "ig",
+     "today": 0,
+     "total": 89,
+     "queued": 2
+    },
+    {
+     "k": "x",
+     "today": 0,
+     "total": 18
+    },
+    {
+     "k": "tiktok",
+     "today": 0,
+     "total": 69
+    },
+    {
+     "k": "yt",
+     "today": 0,
+     "total": 118,
+     "queued": 0
+    }
+   ],
+   "recent": [
+    {
+     "d": "2026-11-29",
+     "kind": "Instagram",
+     "title": "同じ値段のみかん、大きいの4個と小さいの8個、量が多いのはどっち？（大きさと量の計算）",
+     "url": "https://www.instagram.com/reel/DgUw_p4qbgL/"
+    },
+    {
+     "d": "2026-11-29",
+     "kind": "Instagram",
+     "title": "1年で税込2,200万円売って、1,320万円仕入れた。納める消費税はいくら？（消費税の納…",
+     "url": "https://www.instagram.com/reel/DgT6D8ly563/"
+    },
+    {
+     "d": "2026-11-29",
+     "kind": "Instagram",
+     "title": "月額の会員が100人、毎月5%がやめると1年後に残るのは何人？（会員の減り方と売上の計算）",
+     "url": "https://www.instagram.com/reel/DgTXuYTx3jq/"
+    },
+    {
+     "d": "2026-11-29",
+     "kind": "YouTube",
+     "title": "毎月1万円を20年、年5%で増えたら、いくらになる？（積み立てと複利の計算）",
+     "url": "https://youtu.be/pPmUGsBTRow"
+    },
+    {
+     "d": "2026-11-29",
+     "kind": "YouTube",
+     "title": "仮想通貨で100万円もうかったら、税金はいくら？（暗号資産は雑所得・総合課税、株は約20%）",
+     "url": "https://youtu.be/EmFsF6W9UYg"
+    },
+    {
+     "d": "2026-11-29",
+     "kind": "YouTube",
+     "title": "仕入れが5%安くなったら、利益は何%増える？（仕入れ値と粗利の計算）",
+     "url": "https://youtu.be/JlyQn-DUtgg"
+    }
+   ],
+   "week": [
+    15,
+    13,
+    12,
+    16,
+    16,
+    16,
+    0
+   ]
+  },
+  {
+   "id": "studio",
+   "ja": "制作部",
+   "en": "Studio",
+   "sub_ja": "リール・長い動画・note",
+   "sub_en": "Reels · long videos · note",
+   "stats": [
+    {
+     "k": "reels",
+     "today": 0,
+     "total": 91
+    },
+    {
+     "k": "long",
+     "today": 0,
+     "total": 9,
+     "queued": 0
+    },
+    {
+     "k": "note",
+     "today": 0,
+     "total": 67
+    }
+   ],
+   "recent": [
+    {
+     "d": "2026-11-29",
+     "kind": "note",
+     "title": "123SDカードが書き込み禁止で解除できないときは？ロックスイッチの仕組み"
+    },
+    {
+     "d": "2026-11-28",
+     "kind": "note",
+     "title": "122送ったメールが相手の迷惑メールに入るのはなぜ？SPF・DKIM・DMARC"
+    },
+    {
+     "d": "2026-11-27",
+     "kind": "note",
+     "title": "121ブラックフライデーの偽通販サイト、見分け方"
+    },
+    {
+     "d": "2026-11-25",
+     "kind": "YouTube",
+     "title": "・もしも検証",
+     "url": "https://youtu.be/A1QNuP6AsNU"
+    },
+    {
+     "d": "2026-11-22",
+     "kind": "YouTube",
+     "title": "もしも検証 もしもコロナが来なかった2026年",
+     "url": "https://youtu.be/8-lhzTGxMYY"
+    },
+    {
+     "d": "2026-11-18",
+     "kind": "YouTube",
+     "title": "もしも検証 硬貨1億枚を金属として換算",
+     "url": "https://youtu.be/Ahry1VhaVpw"
+    }
+   ],
+   "week": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0
+   ]
+  },
+  {
+   "id": "biz",
+   "ja": "営業部",
+   "en": "Sales",
+   "sub_ja": "問い合わせ・案件の巡回と応募",
+   "sub_en": "Inquiries · project scouting",
+   "stats": [],
+   "recent": [],
+   "week": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "dev",
+   "ja": "開発部",
+   "en": "Development",
+   "sub_ja": "無料ツール・業種別スタジオ・自動返信",
+   "sub_en": "Free tools · industry studios · auto-replies",
+   "stats": [
+    {
+     "k": "tools",
+     "today": 0,
+     "total": 32
+    },
+    {
+     "k": "studio_tools",
+     "total": 16
+    }
+   ],
+   "recent": [
+    {
+     "d": "2026-11-23",
+     "kind": "無料ツール",
+     "title": "ウィジェット見本JSON（AIの残り・架空の値・クロール除外）",
+     "url": "https://tools.equaglobal.com/widget-demo/summary.json"
+    },
+    {
+     "d": "2026-11-05",
+     "kind": "無料ツール",
+     "title": "作り変えの案内（御社向け）",
+     "url": "https://tools.equaglobal.com/studio/custom/"
+    },
+    {
+     "d": "2026-11-04",
+     "kind": "無料ツール",
+     "title": "Trading Studio 英語見本",
+     "url": "https://tools.equaglobal.com/studio/trading/"
+    },
+    {
+     "d": "2026-11-04",
+     "kind": "無料ツール",
+     "title": "Drawdown recovery calculator（英語）",
+     "url": "https://tools.equaglobal.com/drawdown-recovery/"
+    },
+    {
+     "d": "2026-11-01",
+     "kind": "無料ツール",
+     "title": "フリーランス・個人事業主スタジオ（見本）",
+     "url": "https://tools.equaglobal.com/studio/freelance/"
+    },
+    {
+     "d": "2026-10-31",
+     "kind": "無料ツール",
+     "title": "建設の数量計算",
+     "url": "https://tools.equaglobal.com/suryo/"
+    }
+   ],
+   "week": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "pr",
+   "ja": "広報部",
+   "en": "Publishing",
+   "sub_ja": "ブログ・Qiita・はてな",
+   "sub_en": "Blog · Qiita · Hatena",
+   "stats": [
+    {
+     "k": "blog",
+     "today": 0,
+     "total": 72
+    },
+    {
+     "k": "qiita",
+     "today": 0,
+     "total": 17
+    },
+    {
+     "k": "hatena",
+     "today": 0,
+     "total": 14
+    }
+   ],
+   "recent": [
+    {
+     "d": "2026-11-22",
+     "kind": "はてな",
+     "title": "雨の予備日（20日＋3割では足りない）"
+    },
+    {
+     "d": "2026-11-21",
+     "kind": "はてな",
+     "title": "家賃と更新料の月あたり"
+    },
+    {
+     "d": "2026-11-20",
+     "kind": "はてな",
+     "title": "大きいサイズのほうが安い？「100mlあたり」で比べる"
+    },
+    {
+     "d": "2026-11-19",
+     "kind": "はてな",
+     "title": "手数料10%のお店で「粗利30%」を残す売値は？"
+    },
+    {
+     "d": "2026-11-18",
+     "kind": "Qiita",
+     "title": "GA4でLINEボタンのクリックと相談欄の表示を数える"
+    },
+    {
+     "d": "2026-11-17",
+     "kind": "Qiita",
+     "title": "IGリールの合言葉コメントへ自動DM（Webhook）"
+    }
+   ],
+   "week": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": "admin",
+   "ja": "管理部",
+   "en": "Operations",
+   "sub_ja": "集計・同期・記録",
+   "sub_en": "Tallies · sync · records",
+   "stats": [],
+   "recent": [],
+   "week": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "kpi": [
+  {
+   "id": "ig_followers",
+   "v": 4924,
+   "delta": 47,
+   "prev_d": "2026-11-28",
+   "asof": "2026-11-29",
+   "series": [
+    {
+     "d": "2026-11-15",
+     "v": 3710
+    },
+    {
+     "d": "2026-11-16",
+     "v": 3786
+    },
+    {
+     "d": "2026-11-17",
+     "v": 3869
+    },
+    {
+     "d": "2026-11-18",
+     "v": 3948
+    },
+    {
+     "d": "2026-11-20",
+     "v": 4129
+    },
+    {
+     "d": "2026-11-21",
+     "v": 4228
+    },
+    {
+     "d": "2026-11-22",
+     "v": 4338
+    },
+    {
+     "d": "2026-11-23",
+     "v": 4625
+    },
+    {
+     "d": "2026-11-24",
+     "v": 4698
+    },
+    {
+     "d": "2026-11-25",
+     "v": 4756
+    },
+    {
+     "d": "2026-11-26",
+     "v": 4815
+    },
+    {
+     "d": "2026-11-27",
+     "v": 4839
+    },
+    {
+     "d": "2026-11-28",
+     "v": 4877
+    },
+    {
+     "d": "2026-11-29",
+     "v": 4924
+    }
+   ]
+  },
+  {
+   "id": "tt_followers",
+   "v": 5451,
+   "delta": 4,
+   "prev_d": "2026-11-27",
+   "asof": "2026-11-28",
+   "series": [
+    {
+     "d": "2026-11-15",
+     "v": 5448
+    },
+    {
+     "d": "2026-11-16",
+     "v": 5447
+    },
+    {
+     "d": "2026-11-18",
+     "v": 5446
+    },
+    {
+     "d": "2026-11-20",
+     "v": 5446
+    },
+    {
+     "d": "2026-11-21",
+     "v": 5446
+    },
+    {
+     "d": "2026-11-22",
+     "v": 5444
+    },
+    {
+     "d": "2026-11-23",
+     "v": 5444
+    },
+    {
+     "d": "2026-11-24",
+     "v": 5444
+    },
+    {
+     "d": "2026-11-25",
+     "v": 5446
+    },
+    {
+     "d": "2026-11-26",
+     "v": 5446
+    },
+    {
+     "d": "2026-11-27",
+     "v": 5447
+    },
+    {
+     "d": "2026-11-28",
+     "v": 5451
+    }
+   ]
+  },
+  {
+   "id": "week_published",
+   "v": 47,
+   "breakdown": {
+    "reels": 18,
+    "shorts": 25,
+    "long": 1,
+    "note": 3,
+    "blog": 0,
+    "tools": 0
+   },
+   "asof": "2026-11-30",
+   "series": [
+    {
+     "d": "2026-11-24",
+     "v": 8
+    },
+    {
+     "d": "2026-11-25",
+     "v": 8
+    },
+    {
+     "d": "2026-11-26",
+     "v": 4
+    },
+    {
+     "d": "2026-11-27",
+     "v": 9
+    },
+    {
+     "d": "2026-11-28",
+     "v": 9
+    },
+    {
+     "d": "2026-11-29",
+     "v": 9
+    },
+    {
+     "d": "2026-11-30",
+     "v": 0
+    }
+   ]
+  },
+  {
+   "id": "tools_total",
+   "v": 32,
+   "asof": "2026-11-30",
+   "series": [
+    {
+     "d": "2026-11-17",
+     "v": 31
+    },
+    {
+     "d": "2026-11-18",
+     "v": 31
+    },
+    {
+     "d": "2026-11-19",
+     "v": 31
+    },
+    {
+     "d": "2026-11-20",
+     "v": 31
+    },
+    {
+     "d": "2026-11-21",
+     "v": 31
+    },
+    {
+     "d": "2026-11-22",
+     "v": 31
+    },
+    {
+     "d": "2026-11-23",
+     "v": 32
+    },
+    {
+     "d": "2026-11-24",
+     "v": 32
+    },
+    {
+     "d": "2026-11-25",
+     "v": 32
+    },
+    {
+     "d": "2026-11-26",
+     "v": 32
+    },
+    {
+     "d": "2026-11-27",
+     "v": 32
+    },
+    {
+     "d": "2026-11-28",
+     "v": 32
+    },
+    {
+     "d": "2026-11-29",
+     "v": 32
+    },
+    {
+     "d": "2026-11-30",
+     "v": 32
+    }
+   ]
+  },
+  {
+   "id": "jobs_today",
+   "client": true
+  }
+ ],
+ "activity": [
+  {
+   "t": "2026-11-29 23:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-11-29 21:15",
+   "dept": "sns",
+   "kind": "TikTok",
+   "title": "仕入れが5%安くなったら、利益は何%増える？（仕入れ値と粗利の計算）"
+  },
+  {
+   "t": "2026-11-29 21:14",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-11-29 20:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "同じ値段のみかん、大きいの4個と小さいの8個、量が多いのはどっち？（大きさと量の計算）",
+   "url": "https://www.instagram.com/reel/DgUw_p4qbgL/"
+  },
+  {
+   "t": "2026-11-29 18:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "毎月1万円を20年、年5%で増えたら、いくらになる？（積み立てと複利の計算）",
+   "url": "https://youtu.be/pPmUGsBTRow"
+  },
+  {
+   "t": "2026-11-29 17:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-11-29 15:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "仮想通貨で100万円もうかったら、税金はいくら？（暗号資産は雑所得・総合課税、株は約20%）",
+   "url": "https://youtu.be/EmFsF6W9UYg"
+  },
+  {
+   "t": "2026-11-29 12:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "1年で税込2,200万円売って、1,320万円仕入れた。納める消費税はいくら？（消費税の納…",
+   "url": "https://www.instagram.com/reel/DgT6D8ly563/"
+  },
+  {
+   "t": "2026-11-29 12:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "仕入れが5%安くなったら、利益は何%増える？（仕入れ値と粗利の計算）",
+   "url": "https://youtu.be/JlyQn-DUtgg"
+  },
+  {
+   "t": "2026-11-29 12:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-11-29 12:15",
+   "dept": "sns",
+   "kind": "TikTok",
+   "title": "半額シールと2割引を重ねたら、何%引き？"
+  },
+  {
+   "t": "2026-11-29 10:07",
+   "dept": "sns",
+   "kind": "YouTube",
+   "url": "https://youtu.be/bGidDnHPSYY"
+  },
+  {
+   "t": "2026-11-29 07:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "月額の会員が100人、毎月5%がやめると1年後に残るのは何人？（会員の減り方と売上の計算）",
+   "url": "https://www.instagram.com/reel/DgTXuYTx3jq/"
+  },
+  {
+   "t": "2026-11-29 07:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "url": "https://youtu.be/wg_wb205R0c"
+  },
+  {
+   "t": "2026-11-29 06:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-11-29 06:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-11-29",
+   "dept": "studio",
+   "kind": "note",
+   "title": "123SDカードが書き込み禁止で解除できないときは？ロックスイッチの仕組み"
+  },
+  {
+   "t": "2026-11-28 23:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-11-28 21:15",
+   "dept": "sns",
+   "kind": "TikTok",
+   "title": "仮想通貨で100万円もうかったら、税金はいくら？（暗号資産は雑所得・総合課税、株は約20%）"
+  },
+  {
+   "t": "2026-11-28 21:14",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-11-28 20:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "毎月1万円を20年、年5%で増えたら、いくらになる？（積み立てと複利の計算）",
+   "url": "https://www.instagram.com/reel/DgSMMjvu4u2/"
+  },
+  {
+   "t": "2026-11-28 18:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "株価が半分になったら、元に戻すには何%上がればいい？（下がった%と戻すのに要る%）",
+   "url": "https://youtu.be/fl76qXoTfxo"
+  },
+  {
+   "t": "2026-11-28 17:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-11-28 15:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "スマホの白い画面を拡大すると、何色？（約1677万色の正体）",
+   "url": "https://youtu.be/n9jb9RidyD8"
+  },
+  {
+   "t": "2026-11-28 12:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "仕入れが5%安くなったら、利益は何%増える？（仕入れ値と粗利の計算）",
+   "url": "https://www.instagram.com/reel/DgRVRCLBTmN/"
+  },
+  {
+   "t": "2026-11-28 12:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "ビットコインの半減期って何が半分になる？（4年ごとの半減期と上限2,100万BTC）",
+   "url": "https://youtu.be/n4zkw0vFZbg"
+  },
+  {
+   "t": "2026-11-28 12:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-11-28 12:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-11-28 10:07",
+   "dept": "sns",
+   "kind": "YouTube",
+   "url": "https://youtu.be/UfEC8a3_oGE"
+  },
+  {
+   "t": "2026-11-28 07:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "仮想通貨で100万円もうかったら、税金はいくら？（暗号資産は雑所得・総合課税、株は約20%）",
+   "url": "https://www.instagram.com/reel/DgQy7yrBpgb/"
+  },
+  {
+   "t": "2026-11-28 07:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "100円引きと100円分のおまけ、お店に残るのはどっち？（値引きとおまけの利益の計算）",
+   "url": "https://youtu.be/yNNy6B6Ia94"
+  },
+  {
+   "t": "2026-11-28 06:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-11-28 06:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-11-28",
+   "dept": "studio",
+   "kind": "note",
+   "title": "122送ったメールが相手の迷惑メールに入るのはなぜ？SPF・DKIM・DMARC"
+  },
+  {
+   "t": "2026-11-27 23:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-11-27 21:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-11-27 21:15",
+   "dept": "sns",
+   "kind": "TikTok",
+   "title": "株価が半分になったら、元に戻すには何%上がればいい？（下がった%と戻すのに要る%）"
+  },
+  {
+   "t": "2026-11-27 20:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "株価が半分になったら、元に戻すには何%上がればいい？（下がった%と戻すのに要る%）",
+   "url": "https://www.instagram.com/reel/DgPnaUbsMHo/"
+  },
+  {
+   "t": "2026-11-27 18:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "この保存マーク、元は何？（フロッピーディスクの容量）",
+   "url": "https://youtu.be/nJRV2KQA058"
+  },
+  {
+   "t": "2026-11-27 17:15",
+   "dept": "sns",
+   "kind": "Threads"
+  }
+ ]
+}
