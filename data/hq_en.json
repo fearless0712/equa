@@ -1,7 +1,7 @@
 {
  "about": "EQUA HQ public data. Built automatically from published records.",
- "today": "2026-11-30",
- "built": "2026-11-30 00:40",
+ "today": "2026-12-01",
+ "built": "2026-12-01 00:40",
  "operator": [
   "Eternal Philosophy",
   "EQUA",
@@ -20,7 +20,7 @@
  ],
  "published": {
   "today": 0,
-  "total": 211,
+  "total": 212,
   "kinds_today": {
    "Blog": 0,
    "Free tools": 0,
@@ -35,7 +35,7 @@
   "kinds_all": {
    "Blog": 72,
    "Free tools": 32,
-   "note": 67,
+   "note": 68,
    "Qiita": 17,
    "Hatena": 14,
    "X": 0,
@@ -44,10 +44,6 @@
    "EQUA site": 2
   },
   "week": [
-   {
-    "d": "2026-11-24",
-    "n": 0
-   },
    {
     "d": "2026-11-25",
     "n": 0
@@ -70,18 +66,16 @@
    },
    {
     "d": "2026-11-30",
+    "n": 1
+   },
+   {
+    "d": "2026-12-01",
     "n": 0
    }
   ],
   "today_items": []
  },
  "log": [
-  {
-   "d": "10/31",
-   "t": null,
-   "kind": "note",
-   "s": "note article published: “87壁紙（クロス）の必要な長さの計算方法”"
-  },
   {
    "d": "11/1",
    "t": null,
@@ -435,6 +429,12 @@
    "t": null,
    "kind": "note",
    "s": "note article published: “123SDカードが書き込み禁止で解除できないときは？ロックスイッチの仕組み”"
+  },
+  {
+   "d": "11/30",
+   "t": null,
+   "kind": "note",
+   "s": "note article published: “124Suicaは電池がないのになぜ動く？ICカードが改札機から電気をもらう仕組み”"
   }
  ],
  "queue": {
@@ -722,8 +722,19 @@
  },
  "proof": {
   "daily|00:03": "done",
+  "tt_res|04:47": "done",
+  "tt_pub|06:15": "queued",
+  "tt_pub|12:15": "queued",
+  "tt_pub|21:15": "queued",
+  "yt_res|05:47": "done",
+  "yt_pub|07:37": "queued",
+  "yt_pub|10:37": "queued",
+  "yt_pub|12:37": "queued",
+  "yt_pub|15:37": "queued",
+  "yt_pub|18:37": "queued",
   "ig_reel|07:20": "queued",
-  "ig_reel|12:20": "queued"
+  "ig_reel|12:20": "queued",
+  "ig_reel|20:20": "queued"
  },
  "depts": [
   {
@@ -736,13 +747,13 @@
     {
      "k": "threads",
      "today": 0,
-     "total": 131
+     "total": 136
     },
     {
      "k": "ig",
      "today": 0,
-     "total": 89,
-     "queued": 2
+     "total": 92,
+     "queued": 3
     },
     {
      "k": "x",
@@ -752,57 +763,57 @@
     {
      "k": "tiktok",
      "today": 0,
-     "total": 69
+     "total": 72
     },
     {
      "k": "yt",
      "today": 0,
-     "total": 118,
-     "queued": 0
+     "total": 123,
+     "queued": 5
     }
    ],
    "recent": [
     {
-     "d": "2026-11-29",
+     "d": "2026-11-30",
      "kind": "Instagram",
-     "title": "同じ値段のみかん、大きいの4個と小さいの8個、量が多いのはどっち？（大きさと量の計算）",
-     "url": "https://www.instagram.com/reel/DgUw_p4qbgL/"
+     "title": "値段を5%上げたら、利益は何%増える？（値上げと粗利の計算）",
+     "url": "https://www.instagram.com/reel/DgXVy0Vot3j/"
     },
     {
-     "d": "2026-11-29",
+     "d": "2026-11-30",
      "kind": "Instagram",
+     "title": "「毎月10%増えます」と誘われた100万円、1年後はいくら？（月10%の複利の計算）",
+     "url": "https://www.instagram.com/reel/DgWe2jGNkCm/"
+    },
+    {
+     "d": "2026-11-30",
+     "kind": "Instagram",
+     "title": "同じお菓子の「2割増量」と「2割引き」、得なのはどっち？（増量と値引きの計算）",
+     "url": "https://www.instagram.com/reel/DgV8o0bs-Sf/"
+    },
+    {
+     "d": "2026-11-30",
+     "kind": "YouTube",
      "title": "1年で税込2,200万円売って、1,320万円仕入れた。納める消費税はいくら？（消費税の納…",
-     "url": "https://www.instagram.com/reel/DgT6D8ly563/"
+     "url": "https://youtu.be/NZrqF3P4750"
     },
     {
-     "d": "2026-11-29",
-     "kind": "Instagram",
+     "d": "2026-11-30",
+     "kind": "YouTube",
+     "title": "「毎月10%増えます」と誘われた100万円、1年後はいくら？（月10%の複利の計算）",
+     "url": "https://youtu.be/17qaiwLB3EU"
+    },
+    {
+     "d": "2026-11-30",
+     "kind": "YouTube",
      "title": "月額の会員が100人、毎月5%がやめると1年後に残るのは何人？（会員の減り方と売上の計算）",
-     "url": "https://www.instagram.com/reel/DgTXuYTx3jq/"
-    },
-    {
-     "d": "2026-11-29",
-     "kind": "YouTube",
-     "title": "毎月1万円を20年、年5%で増えたら、いくらになる？（積み立てと複利の計算）",
-     "url": "https://youtu.be/pPmUGsBTRow"
-    },
-    {
-     "d": "2026-11-29",
-     "kind": "YouTube",
-     "title": "仮想通貨で100万円もうかったら、税金はいくら？（暗号資産は雑所得・総合課税、株は約20%）",
-     "url": "https://youtu.be/EmFsF6W9UYg"
-    },
-    {
-     "d": "2026-11-29",
-     "kind": "YouTube",
-     "title": "仕入れが5%安くなったら、利益は何%増える？（仕入れ値と粗利の計算）",
-     "url": "https://youtu.be/JlyQn-DUtgg"
+     "url": "https://youtu.be/tTstk14LzAg"
     }
    ],
    "week": [
-    15,
     13,
     12,
+    16,
     16,
     16,
     16,
@@ -819,7 +830,7 @@
     {
      "k": "reels",
      "today": 0,
-     "total": 91
+     "total": 95
     },
     {
      "k": "long",
@@ -830,10 +841,15 @@
     {
      "k": "note",
      "today": 0,
-     "total": 67
+     "total": 68
     }
    ],
    "recent": [
+    {
+     "d": "2026-11-30",
+     "kind": "note",
+     "title": "124Suicaは電池がないのになぜ動く？ICカードが改札機から電気をもらう仕組み"
+    },
     {
      "d": "2026-11-29",
      "kind": "note",
@@ -860,18 +876,12 @@
      "kind": "YouTube",
      "title": "もしも検証 もしもコロナが来なかった2026年",
      "url": "https://youtu.be/8-lhzTGxMYY"
-    },
-    {
-     "d": "2026-11-18",
-     "kind": "YouTube",
-     "title": "もしも検証 硬貨1億枚を金属として換算",
-     "url": "https://youtu.be/Ahry1VhaVpw"
     }
    ],
    "week": [
-    0,
     1,
     0,
+    1,
     1,
     1,
     1,
@@ -1170,21 +1180,17 @@
   },
   {
    "id": "week_published",
-   "v": 47,
+   "v": 48,
    "breakdown": {
     "reels": 18,
     "shorts": 25,
     "long": 1,
-    "note": 3,
+    "note": 4,
     "blog": 0,
     "tools": 0
    },
-   "asof": "2026-11-30",
+   "asof": "2026-12-01",
    "series": [
-    {
-     "d": "2026-11-24",
-     "v": 8
-    },
     {
      "d": "2026-11-25",
      "v": 8
@@ -1207,6 +1213,10 @@
     },
     {
      "d": "2026-11-30",
+     "v": 9
+    },
+    {
+     "d": "2026-12-01",
      "v": 0
     }
    ]
@@ -1214,12 +1224,8 @@
   {
    "id": "tools_total",
    "v": 32,
-   "asof": "2026-11-30",
+   "asof": "2026-12-01",
    "series": [
-    {
-     "d": "2026-11-17",
-     "v": 31
-    },
     {
      "d": "2026-11-18",
      "v": 31
@@ -1271,6 +1277,10 @@
     {
      "d": "2026-11-30",
      "v": 32
+    },
+    {
+     "d": "2026-12-01",
+     "v": 32
     }
    ]
   },
@@ -1280,6 +1290,108 @@
   }
  ],
  "activity": [
+  {
+   "t": "2026-11-30 23:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-11-30 21:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-11-30 21:15",
+   "dept": "sns",
+   "kind": "TikTok",
+   "title": "お客さんの状況を知りたいとき、いきなり聞いていい？「質問話法」の使い方"
+  },
+  {
+   "t": "2026-11-30 20:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "値段を5%上げたら、利益は何%増える？（値上げと粗利の計算）",
+   "url": "https://www.instagram.com/reel/DgXVy0Vot3j/"
+  },
+  {
+   "t": "2026-11-30 18:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "1年で税込2,200万円売って、1,320万円仕入れた。納める消費税はいくら？（消費税の納…",
+   "url": "https://youtu.be/NZrqF3P4750"
+  },
+  {
+   "t": "2026-11-30 17:23",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-11-30 15:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "url": "https://youtu.be/VWNlJEm_sQA"
+  },
+  {
+   "t": "2026-11-30 12:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "「毎月10%増えます」と誘われた100万円、1年後はいくら？（月10%の複利の計算）",
+   "url": "https://www.instagram.com/reel/DgWe2jGNkCm/"
+  },
+  {
+   "t": "2026-11-30 12:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "「毎月10%増えます」と誘われた100万円、1年後はいくら？（月10%の複利の計算）",
+   "url": "https://youtu.be/17qaiwLB3EU"
+  },
+  {
+   "t": "2026-11-30 12:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-11-30 12:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-11-30 10:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "月額の会員が100人、毎月5%がやめると1年後に残るのは何人？（会員の減り方と売上の計算）",
+   "url": "https://youtu.be/tTstk14LzAg"
+  },
+  {
+   "t": "2026-11-30 07:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "同じお菓子の「2割増量」と「2割引き」、得なのはどっち？（増量と値引きの計算）",
+   "url": "https://www.instagram.com/reel/DgV8o0bs-Sf/"
+  },
+  {
+   "t": "2026-11-30 07:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "url": "https://youtu.be/fsthGOhbau0"
+  },
+  {
+   "t": "2026-11-30 06:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-11-30 06:15",
+   "dept": "sns",
+   "kind": "TikTok",
+   "title": "電車で一番空いてるのは何車両目？（号車ごとの混み方）"
+  },
+  {
+   "t": "2026-11-30",
+   "dept": "studio",
+   "kind": "note",
+   "title": "124Suicaは電池がないのになぜ動く？ICカードが改札機から電気をもらう仕組み"
+  },
   {
    "t": "2026-11-29 23:15",
    "dept": "sns",
@@ -1414,108 +1526,6 @@
   },
   {
    "t": "2026-11-28 17:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-11-28 15:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "スマホの白い画面を拡大すると、何色？（約1677万色の正体）",
-   "url": "https://youtu.be/n9jb9RidyD8"
-  },
-  {
-   "t": "2026-11-28 12:52",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "仕入れが5%安くなったら、利益は何%増える？（仕入れ値と粗利の計算）",
-   "url": "https://www.instagram.com/reel/DgRVRCLBTmN/"
-  },
-  {
-   "t": "2026-11-28 12:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "ビットコインの半減期って何が半分になる？（4年ごとの半減期と上限2,100万BTC）",
-   "url": "https://youtu.be/n4zkw0vFZbg"
-  },
-  {
-   "t": "2026-11-28 12:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-11-28 12:15",
-   "dept": "sns",
-   "kind": "TikTok"
-  },
-  {
-   "t": "2026-11-28 10:07",
-   "dept": "sns",
-   "kind": "YouTube",
-   "url": "https://youtu.be/UfEC8a3_oGE"
-  },
-  {
-   "t": "2026-11-28 07:52",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "仮想通貨で100万円もうかったら、税金はいくら？（暗号資産は雑所得・総合課税、株は約20%）",
-   "url": "https://www.instagram.com/reel/DgQy7yrBpgb/"
-  },
-  {
-   "t": "2026-11-28 07:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "100円引きと100円分のおまけ、お店に残るのはどっち？（値引きとおまけの利益の計算）",
-   "url": "https://youtu.be/yNNy6B6Ia94"
-  },
-  {
-   "t": "2026-11-28 06:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-11-28 06:15",
-   "dept": "sns",
-   "kind": "TikTok"
-  },
-  {
-   "t": "2026-11-28",
-   "dept": "studio",
-   "kind": "note",
-   "title": "122送ったメールが相手の迷惑メールに入るのはなぜ？SPF・DKIM・DMARC"
-  },
-  {
-   "t": "2026-11-27 23:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-11-27 21:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-11-27 21:15",
-   "dept": "sns",
-   "kind": "TikTok",
-   "title": "株価が半分になったら、元に戻すには何%上がればいい？（下がった%と戻すのに要る%）"
-  },
-  {
-   "t": "2026-11-27 20:52",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "株価が半分になったら、元に戻すには何%上がればいい？（下がった%と戻すのに要る%）",
-   "url": "https://www.instagram.com/reel/DgPnaUbsMHo/"
-  },
-  {
-   "t": "2026-11-27 18:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "この保存マーク、元は何？（フロッピーディスクの容量）",
-   "url": "https://youtu.be/nJRV2KQA058"
-  },
-  {
-   "t": "2026-11-27 17:15",
    "dept": "sns",
    "kind": "Threads"
   }
