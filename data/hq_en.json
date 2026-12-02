@@ -1,7 +1,7 @@
 {
  "about": "EQUA HQ public data. Built automatically from published records.",
- "today": "2026-12-02",
- "built": "2026-12-02 00:38",
+ "today": "2026-12-03",
+ "built": "2026-12-03 06:12",
  "operator": [
   "Eternal Philosophy",
   "EQUA",
@@ -45,10 +45,6 @@
   },
   "week": [
    {
-    "d": "2026-11-26",
-    "n": 0
-   },
-   {
     "d": "2026-11-27",
     "n": 1
    },
@@ -70,6 +66,10 @@
    },
    {
     "d": "2026-12-02",
+    "n": 0
+   },
+   {
+    "d": "2026-12-03",
     "n": 0
    }
   ],
@@ -735,12 +735,12 @@
     {
      "k": "threads",
      "today": 0,
-     "total": 141
+     "total": 146
     },
     {
      "k": "ig",
      "today": 0,
-     "total": 95,
+     "total": 98,
      "queued": 1
     },
     {
@@ -751,55 +751,55 @@
     {
      "k": "tiktok",
      "today": 0,
-     "total": 75
+     "total": 78
     },
     {
      "k": "yt",
      "today": 0,
-     "total": 128,
+     "total": 133,
      "queued": 0
     }
    ],
    "recent": [
     {
-     "d": "2026-12-01",
+     "d": "2026-12-02",
      "kind": "Instagram",
+     "title": "リピート客（また来てくれるお客さん）が10人増えたら、利益は何%増える？（リピートと広告費…",
+     "url": "https://www.instagram.com/reel/DgceOV_hj1x/"
+    },
+    {
+     "d": "2026-12-02",
+     "kind": "Instagram",
+     "title": "送料が10%上がったら、利益は何%減る？（送料と利益の計算）",
+     "url": "https://www.instagram.com/reel/Dgbk_q_hVNw/"
+    },
+    {
+     "d": "2026-12-02",
+     "kind": "Instagram",
+     "title": "株で10万円もうかったら、税金はいくら？（課税口座とNISAのちがい）",
+     "url": "https://www.instagram.com/reel/DgbCql1KAED/"
+    },
+    {
+     "d": "2026-12-02",
+     "kind": "YouTube",
+     "title": "株で10万円もうかったら、税金はいくら？（課税口座とNISAのちがい）",
+     "url": "https://youtu.be/JQm1DN-ARcI"
+    },
+    {
+     "d": "2026-12-02",
+     "kind": "YouTube",
+     "title": "10円玉が実は最強!? 硬貨を溶かすと何円分？ 1円玉1億枚は1億円より上？",
+     "url": "https://youtu.be/6Lbx3xcIv3o"
+    },
+    {
+     "d": "2026-12-02",
+     "kind": "YouTube",
      "title": "電車で一番空いてるのは何車両目？（号車ごとの混み方）",
-     "url": "https://www.instagram.com/reel/DgZ5bVUyxsW/"
-    },
-    {
-     "d": "2026-12-01",
-     "kind": "Instagram",
-     "title": "時給が5%上がったら、お店のもうけは何%減る？（人件費ともうけの計算）",
-     "url": "https://www.instagram.com/reel/DgZAMzSzPA7/"
-    },
-    {
-     "d": "2026-12-01",
-     "kind": "Instagram",
-     "title": "お店の売上が1割増えたら、もうけは何割増える？（固定費ともうけの計算）",
-     "url": "https://www.instagram.com/reel/DgYd3mIhC85/"
-    },
-    {
-     "d": "2026-12-01",
-     "kind": "YouTube",
-     "title": "時給が5%上がったら、お店のもうけは何%減る？（人件費ともうけの計算）",
-     "url": "https://youtu.be/3mjt2AeTA-Y"
-    },
-    {
-     "d": "2026-12-01",
-     "kind": "YouTube",
-     "title": "お店の売上が1割増えたら、もうけは何割増える？（固定費ともうけの計算）",
-     "url": "https://youtu.be/rbpYCu4inl8"
-    },
-    {
-     "d": "2026-12-01",
-     "kind": "YouTube",
-     "title": "値段を5%上げたら、利益は何%増える？（値上げと粗利の計算）",
-     "url": "https://youtu.be/RHHTJPG3wNs"
+     "url": "https://youtu.be/k8UfrmFiZ4U"
     }
    ],
    "week": [
-    12,
+    16,
     16,
     16,
     16,
@@ -818,7 +818,7 @@
     {
      "k": "reels",
      "today": 0,
-     "total": 96
+     "total": 99
     },
     {
      "k": "long",
@@ -867,12 +867,12 @@
     }
    ],
    "week": [
+    1,
+    1,
+    1,
+    1,
+    1,
     0,
-    1,
-    1,
-    1,
-    1,
-    1,
     0
    ]
   },
@@ -1168,21 +1168,17 @@
   },
   {
    "id": "week_published",
-   "v": 49,
+   "v": 53,
    "breakdown": {
     "reels": 18,
-    "shorts": 26,
+    "shorts": 30,
     "long": 0,
     "note": 5,
     "blog": 0,
     "tools": 0
    },
-   "asof": "2026-12-02",
+   "asof": "2026-12-03",
    "series": [
-    {
-     "d": "2026-11-26",
-     "v": 4
-    },
     {
      "d": "2026-11-27",
      "v": 9
@@ -1205,6 +1201,10 @@
     },
     {
      "d": "2026-12-02",
+     "v": 8
+    },
+    {
+     "d": "2026-12-03",
      "v": 0
     }
    ]
@@ -1212,12 +1212,8 @@
   {
    "id": "tools_total",
    "v": 32,
-   "asof": "2026-12-02",
+   "asof": "2026-12-03",
    "series": [
-    {
-     "d": "2026-11-19",
-     "v": 31
-    },
     {
      "d": "2026-11-20",
      "v": 31
@@ -1269,6 +1265,10 @@
     {
      "d": "2026-12-02",
      "v": 32
+    },
+    {
+     "d": "2026-12-03",
+     "v": 32
     }
    ]
   },
@@ -1278,6 +1278,101 @@
   }
  ],
  "activity": [
+  {
+   "t": "2026-12-02 23:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-02 21:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-02 21:15",
+   "dept": "sns",
+   "kind": "TikTok",
+   "title": "初対面の人が本音を話してくれないとき、どうする？「開放話法」の使い方"
+  },
+  {
+   "t": "2026-12-02 20:42",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "リピート客（また来てくれるお客さん）が10人増えたら、利益は何%増える？（リピートと広告費…",
+   "url": "https://www.instagram.com/reel/DgceOV_hj1x/"
+  },
+  {
+   "t": "2026-12-02 18:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "株で10万円もうかったら、税金はいくら？（課税口座とNISAのちがい）",
+   "url": "https://youtu.be/JQm1DN-ARcI"
+  },
+  {
+   "t": "2026-12-02 17:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-02 15:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "url": "https://youtu.be/CmfyWV4_0Hc"
+  },
+  {
+   "t": "2026-12-02 12:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "10円玉が実は最強!? 硬貨を溶かすと何円分？ 1円玉1億枚は1億円より上？",
+   "url": "https://youtu.be/6Lbx3xcIv3o"
+  },
+  {
+   "t": "2026-12-02 12:22",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "送料が10%上がったら、利益は何%減る？（送料と利益の計算）",
+   "url": "https://www.instagram.com/reel/Dgbk_q_hVNw/"
+  },
+  {
+   "t": "2026-12-02 12:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-02 12:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-12-02 10:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "電車で一番空いてるのは何車両目？（号車ごとの混み方）",
+   "url": "https://youtu.be/k8UfrmFiZ4U"
+  },
+  {
+   "t": "2026-12-02 07:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "url": "https://youtu.be/sVCuGSS4r9g"
+  },
+  {
+   "t": "2026-12-02 07:22",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "株で10万円もうかったら、税金はいくら？（課税口座とNISAのちがい）",
+   "url": "https://www.instagram.com/reel/DgbCql1KAED/"
+  },
+  {
+   "t": "2026-12-02 06:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-02 06:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
   {
    "t": "2026-12-01 23:16",
    "dept": "sns",
@@ -1421,102 +1516,6 @@
    "dept": "sns",
    "kind": "YouTube",
    "url": "https://youtu.be/VWNlJEm_sQA"
-  },
-  {
-   "t": "2026-11-30 12:52",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "「毎月10%増えます」と誘われた100万円、1年後はいくら？（月10%の複利の計算）",
-   "url": "https://www.instagram.com/reel/DgWe2jGNkCm/"
-  },
-  {
-   "t": "2026-11-30 12:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "「毎月10%増えます」と誘われた100万円、1年後はいくら？（月10%の複利の計算）",
-   "url": "https://youtu.be/17qaiwLB3EU"
-  },
-  {
-   "t": "2026-11-30 12:16",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-11-30 12:15",
-   "dept": "sns",
-   "kind": "TikTok"
-  },
-  {
-   "t": "2026-11-30 10:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "月額の会員が100人、毎月5%がやめると1年後に残るのは何人？（会員の減り方と売上の計算）",
-   "url": "https://youtu.be/tTstk14LzAg"
-  },
-  {
-   "t": "2026-11-30 07:52",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "同じお菓子の「2割増量」と「2割引き」、得なのはどっち？（増量と値引きの計算）",
-   "url": "https://www.instagram.com/reel/DgV8o0bs-Sf/"
-  },
-  {
-   "t": "2026-11-30 07:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "url": "https://youtu.be/fsthGOhbau0"
-  },
-  {
-   "t": "2026-11-30 06:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-11-30 06:15",
-   "dept": "sns",
-   "kind": "TikTok",
-   "title": "電車で一番空いてるのは何車両目？（号車ごとの混み方）"
-  },
-  {
-   "t": "2026-11-30",
-   "dept": "studio",
-   "kind": "note",
-   "title": "124Suicaは電池がないのになぜ動く？ICカードが改札機から電気をもらう仕組み"
-  },
-  {
-   "t": "2026-11-29 23:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-11-29 21:15",
-   "dept": "sns",
-   "kind": "TikTok",
-   "title": "仕入れが5%安くなったら、利益は何%増える？（仕入れ値と粗利の計算）"
-  },
-  {
-   "t": "2026-11-29 21:14",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-11-29 20:52",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "同じ値段のみかん、大きいの4個と小さいの8個、量が多いのはどっち？（大きさと量の計算）",
-   "url": "https://www.instagram.com/reel/DgUw_p4qbgL/"
-  },
-  {
-   "t": "2026-11-29 18:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "毎月1万円を20年、年5%で増えたら、いくらになる？（積み立てと複利の計算）",
-   "url": "https://youtu.be/pPmUGsBTRow"
-  },
-  {
-   "t": "2026-11-29 17:15",
-   "dept": "sns",
-   "kind": "Threads"
   }
  ],
  "products": {
