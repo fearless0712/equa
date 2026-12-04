@@ -1,7 +1,7 @@
 {
  "about": "EQUA司令塔の公開データ。公開済みの記録から自動で作成。",
- "today": "2026-12-03",
- "built": "2026-12-03 06:12",
+ "today": "2026-12-05",
+ "built": "2026-12-05 00:38",
  "operator": [
   "Eternal Philosophy",
   "EQUA",
@@ -20,7 +20,7 @@
  ],
  "published": {
   "today": 0,
-  "total": 213,
+  "total": 214,
   "kinds_today": {
    "ブログ": 0,
    "無料ツール": 0,
@@ -35,7 +35,7 @@
   "kinds_all": {
    "ブログ": 72,
    "無料ツール": 32,
-   "note": 69,
+   "note": 70,
    "Qiita": 17,
    "はてな": 14,
    "X": 0,
@@ -44,14 +44,6 @@
    "EQUAサイト": 2
   },
   "week": [
-   {
-    "d": "2026-11-27",
-    "n": 1
-   },
-   {
-    "d": "2026-11-28",
-    "n": 1
-   },
    {
     "d": "2026-11-29",
     "n": 1
@@ -70,18 +62,20 @@
    },
    {
     "d": "2026-12-03",
+    "n": 1
+   },
+   {
+    "d": "2026-12-04",
+    "n": 0
+   },
+   {
+    "d": "2026-12-05",
     "n": 0
    }
   ],
   "today_items": []
  },
  "log": [
-  {
-   "d": "11/1",
-   "t": null,
-   "kind": "note",
-   "s": "note公開『生コン量とミキサー車（無料）』"
-  },
   {
    "d": "11/1",
    "t": null,
@@ -435,6 +429,12 @@
    "t": null,
    "kind": "note",
    "s": "note公開『125電子レンジを使うとWi-Fiが切れるのはなぜ？2.4GHzと5GHzの違いと選び方』"
+  },
+  {
+   "d": "12/3",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『126Chromeの更新は再起動しないと反映されない？229件の安全修正が出た今、更新の確…』"
   }
  ],
  "queue": {
@@ -734,8 +734,7 @@
   ]
  },
  "proof": {
-  "daily|00:03": "done",
-  "ig_reel|07:20": "queued"
+  "daily|00:03": "done"
  },
  "depts": [
   {
@@ -748,13 +747,13 @@
     {
      "k": "threads",
      "today": 0,
-     "total": 146
+     "total": 153
     },
     {
      "k": "ig",
      "today": 0,
-     "total": 98,
-     "queued": 1
+     "total": 102,
+     "queued": 0
     },
     {
      "k": "x",
@@ -764,51 +763,51 @@
     {
      "k": "tiktok",
      "today": 0,
-     "total": 78
+     "total": 80
     },
     {
      "k": "yt",
      "today": 0,
-     "total": 133,
+     "total": 137,
      "queued": 0
     }
    ],
    "recent": [
     {
-     "d": "2026-12-02",
+     "d": "2026-12-04",
      "kind": "Instagram",
+     "title": "取引所がハッキングされたら、預けた仮想通貨はどうなる？（取引所に置く・自分で持つの違い）",
+     "url": "https://www.instagram.com/reel/Dgho-WCJjHS/"
+    },
+    {
+     "d": "2026-12-03",
+     "kind": "Instagram",
+     "title": "スマホの指紋認証、他人の指で開いてしまう確率は？（指紋認証と顔認証の安全性）",
+     "url": "https://www.instagram.com/reel/DgfDArLscFG/"
+    },
+    {
+     "d": "2026-12-03",
+     "kind": "Instagram",
+     "title": "ポイント5%をつけたら、お店の利益は何%減る？（ポイント還元と利益の計算）",
+     "url": "https://www.instagram.com/reel/DgeJoHgi_Or/"
+    },
+    {
+     "d": "2026-12-03",
+     "kind": "Instagram",
+     "title": "配当利回り3%の株、株価が25%下がったら利回りは何%？（配当利回りと株価の関係）",
+     "url": "https://www.instagram.com/reel/Dgdq53uM25p/"
+    },
+    {
+     "d": "2026-12-03",
+     "kind": "YouTube",
      "title": "リピート客（また来てくれるお客さん）が10人増えたら、利益は何%増える？（リピートと広告費…",
-     "url": "https://www.instagram.com/reel/DgceOV_hj1x/"
+     "url": "https://youtu.be/XCJA4qUFlrM"
     },
     {
-     "d": "2026-12-02",
-     "kind": "Instagram",
-     "title": "送料が10%上がったら、利益は何%減る？（送料と利益の計算）",
-     "url": "https://www.instagram.com/reel/Dgbk_q_hVNw/"
-    },
-    {
-     "d": "2026-12-02",
-     "kind": "Instagram",
-     "title": "株で10万円もうかったら、税金はいくら？（課税口座とNISAのちがい）",
-     "url": "https://www.instagram.com/reel/DgbCql1KAED/"
-    },
-    {
-     "d": "2026-12-02",
+     "d": "2026-12-03",
      "kind": "YouTube",
-     "title": "株で10万円もうかったら、税金はいくら？（課税口座とNISAのちがい）",
-     "url": "https://youtu.be/JQm1DN-ARcI"
-    },
-    {
-     "d": "2026-12-02",
-     "kind": "YouTube",
-     "title": "10円玉が実は最強!? 硬貨を溶かすと何円分？ 1円玉1億枚は1億円より上？",
-     "url": "https://youtu.be/6Lbx3xcIv3o"
-    },
-    {
-     "d": "2026-12-02",
-     "kind": "YouTube",
-     "title": "電車で一番空いてるのは何車両目？（号車ごとの混み方）",
-     "url": "https://youtu.be/k8UfrmFiZ4U"
+     "title": "配当利回り3%の株、株価が25%下がったら利回りは何%？（配当利回りと株価の関係）",
+     "url": "https://youtu.be/vtxgHVRBjrs"
     }
    ],
    "week": [
@@ -816,8 +815,8 @@
     16,
     16,
     16,
-    16,
-    16,
+    14,
+    3,
     0
    ]
   },
@@ -831,7 +830,7 @@
     {
      "k": "reels",
      "today": 0,
-     "total": 99
+     "total": 102
     },
     {
      "k": "long",
@@ -842,10 +841,15 @@
     {
      "k": "note",
      "today": 0,
-     "total": 69
+     "total": 70
     }
    ],
    "recent": [
+    {
+     "d": "2026-12-03",
+     "kind": "note",
+     "title": "126Chromeの更新は再起動しないと反映されない？229件の安全修正が出た今、更新の確…"
+    },
     {
      "d": "2026-12-01",
      "kind": "note",
@@ -860,11 +864,6 @@
      "d": "2026-11-29",
      "kind": "note",
      "title": "123SDカードが書き込み禁止で解除できないときは？ロックスイッチの仕組み"
-    },
-    {
-     "d": "2026-11-28",
-     "kind": "note",
-     "title": "122送ったメールが相手の迷惑メールに入るのはなぜ？SPF・DKIM・DMARC"
     },
     {
      "d": "2026-11-25",
@@ -883,7 +882,7 @@
     1,
     1,
     1,
-    1,
+    0,
     1,
     0,
     0
@@ -1059,15 +1058,11 @@
  "kpi": [
   {
    "id": "ig_followers",
-   "v": 4924,
-   "delta": 47,
-   "prev_d": "2026-11-28",
-   "asof": "2026-11-29",
+   "v": 5123,
+   "delta": 199,
+   "prev_d": "2026-11-29",
+   "asof": "2026-12-04",
    "series": [
-    {
-     "d": "2026-11-15",
-     "v": 3710
-    },
     {
      "d": "2026-11-16",
      "v": 3786
@@ -1119,6 +1114,10 @@
     {
      "d": "2026-11-29",
      "v": 4924
+    },
+    {
+     "d": "2026-12-04",
+     "v": 5123
     }
    ]
   },
@@ -1181,25 +1180,17 @@
   },
   {
    "id": "week_published",
-   "v": 53,
+   "v": 44,
    "breakdown": {
-    "reels": 18,
-    "shorts": 30,
+    "reels": 16,
+    "shorts": 24,
     "long": 0,
-    "note": 5,
+    "note": 4,
     "blog": 0,
     "tools": 0
    },
-   "asof": "2026-12-03",
+   "asof": "2026-12-05",
    "series": [
-    {
-     "d": "2026-11-27",
-     "v": 9
-    },
-    {
-     "d": "2026-11-28",
-     "v": 9
-    },
     {
      "d": "2026-11-29",
      "v": 9
@@ -1218,6 +1209,14 @@
     },
     {
      "d": "2026-12-03",
+     "v": 8
+    },
+    {
+     "d": "2026-12-04",
+     "v": 1
+    },
+    {
+     "d": "2026-12-05",
      "v": 0
     }
    ]
@@ -1225,16 +1224,8 @@
   {
    "id": "tools_total",
    "v": 32,
-   "asof": "2026-12-03",
+   "asof": "2026-12-05",
    "series": [
-    {
-     "d": "2026-11-20",
-     "v": 31
-    },
-    {
-     "d": "2026-11-21",
-     "v": 31
-    },
     {
      "d": "2026-11-22",
      "v": 31
@@ -1282,6 +1273,14 @@
     {
      "d": "2026-12-03",
      "v": 32
+    },
+    {
+     "d": "2026-12-04",
+     "v": 32
+    },
+    {
+     "d": "2026-12-05",
+     "v": 32
     }
    ]
   },
@@ -1291,6 +1290,112 @@
   }
  ],
  "activity": [
+  {
+   "t": "2026-12-04 23:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-04 20:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "取引所がハッキングされたら、預けた仮想通貨はどうなる？（取引所に置く・自分で持つの違い）",
+   "url": "https://www.instagram.com/reel/Dgho-WCJjHS/"
+  },
+  {
+   "t": "2026-12-04 06:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-03 23:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-03 21:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-12-03 21:04",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-03 20:41",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "スマホの指紋認証、他人の指で開いてしまう確率は？（指紋認証と顔認証の安全性）",
+   "url": "https://www.instagram.com/reel/DgfDArLscFG/"
+  },
+  {
+   "t": "2026-12-03 17:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-03 15:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "リピート客（また来てくれるお客さん）が10人増えたら、利益は何%増える？（リピートと広告費…",
+   "url": "https://youtu.be/XCJA4qUFlrM"
+  },
+  {
+   "t": "2026-12-03 12:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "配当利回り3%の株、株価が25%下がったら利回りは何%？（配当利回りと株価の関係）",
+   "url": "https://youtu.be/vtxgHVRBjrs"
+  },
+  {
+   "t": "2026-12-03 12:20",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "ポイント5%をつけたら、お店の利益は何%減る？（ポイント還元と利益の計算）",
+   "url": "https://www.instagram.com/reel/DgeJoHgi_Or/"
+  },
+  {
+   "t": "2026-12-03 12:17",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-03 12:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-12-03 10:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "送料が10%上がったら、利益は何%減る？（送料と利益の計算）",
+   "url": "https://youtu.be/HNyuhwKcWHg"
+  },
+  {
+   "t": "2026-12-03 07:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "配当利回り3%の株、株価が25%下がったら利回りは何%？（配当利回りと株価の関係）",
+   "url": "https://www.instagram.com/reel/Dgdq53uM25p/"
+  },
+  {
+   "t": "2026-12-03 07:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "url": "https://youtu.be/eSSC4c_6KrI"
+  },
+  {
+   "t": "2026-12-03 06:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-03",
+   "dept": "studio",
+   "kind": "note",
+   "title": "126Chromeの更新は再起動しないと反映されない？229件の安全修正が出た今、更新の確…"
+  },
   {
    "t": "2026-12-02 23:15",
    "dept": "sns",
@@ -1420,115 +1525,6 @@
    "t": "2026-12-01 17:16",
    "dept": "sns",
    "kind": "Threads"
-  },
-  {
-   "t": "2026-12-01 15:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "お店の売上が1割増えたら、もうけは何割増える？（固定費ともうけの計算）",
-   "url": "https://youtu.be/rbpYCu4inl8"
-  },
-  {
-   "t": "2026-12-01 12:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "値段を5%上げたら、利益は何%増える？（値上げと粗利の計算）",
-   "url": "https://youtu.be/RHHTJPG3wNs"
-  },
-  {
-   "t": "2026-12-01 12:22",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "時給が5%上がったら、お店のもうけは何%減る？（人件費ともうけの計算）",
-   "url": "https://www.instagram.com/reel/DgZAMzSzPA7/"
-  },
-  {
-   "t": "2026-12-01 12:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-01 12:15",
-   "dept": "sns",
-   "kind": "TikTok"
-  },
-  {
-   "t": "2026-12-01 10:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "同じお菓子の「2割増量」と「2割引き」、得なのはどっち？（増量と値引きの計算）",
-   "url": "https://youtu.be/MaF0c4XhWy0"
-  },
-  {
-   "t": "2026-12-01 07:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "同じ値段のみかん、大きいの4個と小さいの8個、量が多いのはどっち？（大きさと量の計算）",
-   "url": "https://youtu.be/ssM3k6I8-Vo"
-  },
-  {
-   "t": "2026-12-01 07:22",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "お店の売上が1割増えたら、もうけは何割増える？（固定費ともうけの計算）",
-   "url": "https://www.instagram.com/reel/DgYd3mIhC85/"
-  },
-  {
-   "t": "2026-12-01 06:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-01 06:15",
-   "dept": "sns",
-   "kind": "TikTok"
-  },
-  {
-   "t": "2026-12-01",
-   "dept": "studio",
-   "kind": "note",
-   "title": "125電子レンジを使うとWi-Fiが切れるのはなぜ？2.4GHzと5GHzの違いと選び方"
-  },
-  {
-   "t": "2026-11-30 23:16",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-11-30 21:16",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-11-30 21:15",
-   "dept": "sns",
-   "kind": "TikTok",
-   "title": "お客さんの状況を知りたいとき、いきなり聞いていい？「質問話法」の使い方"
-  },
-  {
-   "t": "2026-11-30 20:52",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "値段を5%上げたら、利益は何%増える？（値上げと粗利の計算）",
-   "url": "https://www.instagram.com/reel/DgXVy0Vot3j/"
-  },
-  {
-   "t": "2026-11-30 18:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "1年で税込2,200万円売って、1,320万円仕入れた。納める消費税はいくら？（消費税の納…",
-   "url": "https://youtu.be/NZrqF3P4750"
-  },
-  {
-   "t": "2026-11-30 17:23",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-11-30 15:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "url": "https://youtu.be/VWNlJEm_sQA"
   }
  ]
 }
