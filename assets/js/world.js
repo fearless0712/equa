@@ -1,4 +1,4 @@
-/* EQUA WORLD — 静的サイト用の小さな描画（Canvas 2D、外部ライブラリなし）
+/* EQUA WORLD — 静的サイト用の簡単な描画（Canvas 2D、外部ライブラリなし）
  * 素材: equa-hq の EQUA WORLD（上段 = HQ の visual slice、下段 = Production Wing。どちらも Founder 承認）。
  * 動きはイメージで、実際の業務状況とは連動しない。
  * <div class="world" data-band="upper|lower"><canvas></canvas></div> を1つずつ描く。 */
