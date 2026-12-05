@@ -1,7 +1,7 @@
 {
  "about": "EQUA HQ public data. Built automatically from published records.",
- "today": "2026-12-05",
- "built": "2026-12-05 00:38",
+ "today": "2026-12-06",
+ "built": "2026-12-06 00:38",
  "operator": [
   "Eternal Philosophy",
   "EQUA",
@@ -20,7 +20,7 @@
  ],
  "published": {
   "today": 0,
-  "total": 214,
+  "total": 215,
   "kinds_today": {
    "Blog": 0,
    "Free tools": 0,
@@ -35,7 +35,7 @@
   "kinds_all": {
    "Blog": 72,
    "Free tools": 32,
-   "note": 70,
+   "note": 71,
    "Qiita": 17,
    "Hatena": 14,
    "X": 0,
@@ -44,10 +44,6 @@
    "EQUA site": 2
   },
   "week": [
-   {
-    "d": "2026-11-29",
-    "n": 1
-   },
    {
     "d": "2026-11-30",
     "n": 1
@@ -70,18 +66,16 @@
    },
    {
     "d": "2026-12-05",
+    "n": 1
+   },
+   {
+    "d": "2026-12-06",
     "n": 0
    }
   ],
   "today_items": []
  },
  "log": [
-  {
-   "d": "11/1",
-   "t": null,
-   "kind": "Hatena",
-   "s": "Hatena post published: “はてな 生コンの量、厚みをcmのまま”"
-  },
   {
    "d": "11/1",
    "t": null,
@@ -435,6 +429,12 @@
    "t": null,
    "kind": "note",
    "s": "note article published: “126Chromeの更新は再起動しないと反映されない？229件の安全修正が出た今、更新の確…”"
+  },
+  {
+   "d": "12/5",
+   "t": null,
+   "kind": "note",
+   "s": "note article published: “127QRコードは汚れても読めるのはなぜ？”"
   }
  ],
  "queue": {
@@ -721,7 +721,10 @@
   ]
  },
  "proof": {
-  "daily|00:03": "done"
+  "daily|00:03": "done",
+  "ig_reel|07:20": "queued",
+  "ig_reel|12:20": "queued",
+  "ig_reel|20:20": "queued"
  },
  "depts": [
   {
@@ -734,13 +737,13 @@
     {
      "k": "threads",
      "today": 0,
-     "total": 153
+     "total": 158
     },
     {
      "k": "ig",
      "today": 0,
-     "total": 102,
-     "queued": 0
+     "total": 104,
+     "queued": 4
     },
     {
      "k": "x",
@@ -750,60 +753,60 @@
     {
      "k": "tiktok",
      "today": 0,
-     "total": 80
+     "total": 83
     },
     {
      "k": "yt",
      "today": 0,
-     "total": 137,
+     "total": 142,
      "queued": 0
     }
    ],
    "recent": [
     {
+     "d": "2026-12-05",
+     "kind": "Instagram",
+     "title": "ネットの住所（IPアドレス）は全部で何個ある？（IPv4とIPv6の数）",
+     "url": "https://www.instagram.com/reel/DgkNx7oRikh/"
+    },
+    {
+     "d": "2026-12-05",
+     "kind": "Instagram",
+     "title": "物価が毎年2%上がると、100万円は10年後いくら分？（インフレとお金の価値）",
+     "url": "https://www.instagram.com/reel/DgjToYoR_lW/"
+    },
+    {
+     "d": "2026-12-05",
+     "kind": "YouTube",
+     "title": "スマホの指紋認証、他人の指で開いてしまう確率は？（指紋認証と顔認証の安全性）",
+     "url": "https://youtu.be/SnEHEVoNQ1o"
+    },
+    {
+     "d": "2026-12-05",
+     "kind": "YouTube",
+     "title": "取引所がハッキングされたら、預けた仮想通貨はどうなる？（取引所に置く・自分で持つの違い）",
+     "url": "https://youtu.be/GyZoIZLL5TI"
+    },
+    {
+     "d": "2026-12-05",
+     "kind": "YouTube",
+     "title": "ポイント5%をつけたら、お店の利益は何%減る？（ポイント還元と利益の計算）",
+     "url": "https://youtu.be/PKeg9ibYeLY"
+    },
+    {
      "d": "2026-12-04",
      "kind": "Instagram",
      "title": "取引所がハッキングされたら、預けた仮想通貨はどうなる？（取引所に置く・自分で持つの違い）",
      "url": "https://www.instagram.com/reel/Dgho-WCJjHS/"
-    },
-    {
-     "d": "2026-12-03",
-     "kind": "Instagram",
-     "title": "スマホの指紋認証、他人の指で開いてしまう確率は？（指紋認証と顔認証の安全性）",
-     "url": "https://www.instagram.com/reel/DgfDArLscFG/"
-    },
-    {
-     "d": "2026-12-03",
-     "kind": "Instagram",
-     "title": "ポイント5%をつけたら、お店の利益は何%減る？（ポイント還元と利益の計算）",
-     "url": "https://www.instagram.com/reel/DgeJoHgi_Or/"
-    },
-    {
-     "d": "2026-12-03",
-     "kind": "Instagram",
-     "title": "配当利回り3%の株、株価が25%下がったら利回りは何%？（配当利回りと株価の関係）",
-     "url": "https://www.instagram.com/reel/Dgdq53uM25p/"
-    },
-    {
-     "d": "2026-12-03",
-     "kind": "YouTube",
-     "title": "リピート客（また来てくれるお客さん）が10人増えたら、利益は何%増える？（リピートと広告費…",
-     "url": "https://youtu.be/XCJA4qUFlrM"
-    },
-    {
-     "d": "2026-12-03",
-     "kind": "YouTube",
-     "title": "配当利回り3%の株、株価が25%下がったら利回りは何%？（配当利回りと株価の関係）",
-     "url": "https://youtu.be/vtxgHVRBjrs"
     }
    ],
    "week": [
     16,
     16,
     16,
-    16,
     14,
     3,
+    15,
     0
    ]
   },
@@ -817,7 +820,7 @@
     {
      "k": "reels",
      "today": 0,
-     "total": 102
+     "total": 108
     },
     {
      "k": "long",
@@ -828,10 +831,15 @@
     {
      "k": "note",
      "today": 0,
-     "total": 70
+     "total": 71
     }
    ],
    "recent": [
+    {
+     "d": "2026-12-05",
+     "kind": "note",
+     "title": "127QRコードは汚れても読めるのはなぜ？"
+    },
     {
      "d": "2026-12-03",
      "kind": "note",
@@ -846,11 +854,6 @@
      "d": "2026-11-30",
      "kind": "note",
      "title": "124Suicaは電池がないのになぜ動く？ICカードが改札機から電気をもらう仕組み"
-    },
-    {
-     "d": "2026-11-29",
-     "kind": "note",
-     "title": "123SDカードが書き込み禁止で解除できないときは？ロックスイッチの仕組み"
     },
     {
      "d": "2026-11-25",
@@ -868,10 +871,10 @@
    "week": [
     1,
     1,
-    1,
     0,
     1,
     0,
+    1,
     0
    ]
   },
@@ -1045,15 +1048,11 @@
  "kpi": [
   {
    "id": "ig_followers",
-   "v": 5123,
-   "delta": 199,
-   "prev_d": "2026-11-29",
-   "asof": "2026-12-04",
+   "v": 5144,
+   "delta": 21,
+   "prev_d": "2026-12-04",
+   "asof": "2026-12-05",
    "series": [
-    {
-     "d": "2026-11-16",
-     "v": 3786
-    },
     {
      "d": "2026-11-17",
      "v": 3869
@@ -1105,83 +1104,26 @@
     {
      "d": "2026-12-04",
      "v": 5123
-    }
-   ]
-  },
-  {
-   "id": "tt_followers",
-   "v": 5451,
-   "delta": 4,
-   "prev_d": "2026-11-27",
-   "asof": "2026-11-28",
-   "series": [
-    {
-     "d": "2026-11-15",
-     "v": 5448
     },
     {
-     "d": "2026-11-16",
-     "v": 5447
-    },
-    {
-     "d": "2026-11-18",
-     "v": 5446
-    },
-    {
-     "d": "2026-11-20",
-     "v": 5446
-    },
-    {
-     "d": "2026-11-21",
-     "v": 5446
-    },
-    {
-     "d": "2026-11-22",
-     "v": 5444
-    },
-    {
-     "d": "2026-11-23",
-     "v": 5444
-    },
-    {
-     "d": "2026-11-24",
-     "v": 5444
-    },
-    {
-     "d": "2026-11-25",
-     "v": 5446
-    },
-    {
-     "d": "2026-11-26",
-     "v": 5446
-    },
-    {
-     "d": "2026-11-27",
-     "v": 5447
-    },
-    {
-     "d": "2026-11-28",
-     "v": 5451
+     "d": "2026-12-05",
+     "v": 5144
     }
    ]
   },
   {
    "id": "week_published",
-   "v": 44,
+   "v": 43,
    "breakdown": {
-    "reels": 16,
+    "reels": 15,
     "shorts": 24,
     "long": 0,
     "note": 4,
     "blog": 0,
     "tools": 0
    },
-   "asof": "2026-12-05",
+   "asof": "2026-12-06",
    "series": [
-    {
-     "d": "2026-11-29",
-     "v": 9
-    },
     {
      "d": "2026-11-30",
      "v": 9
@@ -1204,6 +1146,10 @@
     },
     {
      "d": "2026-12-05",
+     "v": 8
+    },
+    {
+     "d": "2026-12-06",
      "v": 0
     }
    ]
@@ -1211,12 +1157,8 @@
   {
    "id": "tools_total",
    "v": 32,
-   "asof": "2026-12-05",
+   "asof": "2026-12-06",
    "series": [
-    {
-     "d": "2026-11-22",
-     "v": 31
-    },
     {
      "d": "2026-11-23",
      "v": 32
@@ -1268,6 +1210,10 @@
     {
      "d": "2026-12-05",
      "v": 32
+    },
+    {
+     "d": "2026-12-06",
+     "v": 32
     }
    ]
   },
@@ -1277,6 +1223,101 @@
   }
  ],
  "activity": [
+  {
+   "t": "2026-12-05 23:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-05 21:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-05 21:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-12-05 20:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "ネットの住所（IPアドレス）は全部で何個ある？（IPv4とIPv6の数）",
+   "url": "https://www.instagram.com/reel/DgkNx7oRikh/"
+  },
+  {
+   "t": "2026-12-05 18:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "スマホの指紋認証、他人の指で開いてしまう確率は？（指紋認証と顔認証の安全性）",
+   "url": "https://youtu.be/SnEHEVoNQ1o"
+  },
+  {
+   "t": "2026-12-05 17:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-05 15:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "url": "https://youtu.be/iuX-ZhYEtRw"
+  },
+  {
+   "t": "2026-12-05 12:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "取引所がハッキングされたら、預けた仮想通貨はどうなる？（取引所に置く・自分で持つの違い）",
+   "url": "https://youtu.be/GyZoIZLL5TI"
+  },
+  {
+   "t": "2026-12-05 12:24",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "物価が毎年2%上がると、100万円は10年後いくら分？（インフレとお金の価値）",
+   "url": "https://www.instagram.com/reel/DgjToYoR_lW/"
+  },
+  {
+   "t": "2026-12-05 12:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-05 12:15",
+   "dept": "sns",
+   "kind": "TikTok",
+   "title": "電子レンジを使うとWi-Fiが遅くなるのはなぜ？"
+  },
+  {
+   "t": "2026-12-05 10:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "ポイント5%をつけたら、お店の利益は何%減る？（ポイント還元と利益の計算）",
+   "url": "https://youtu.be/PKeg9ibYeLY"
+  },
+  {
+   "t": "2026-12-05 07:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "url": "https://youtu.be/D5kZy-XuYCw"
+  },
+  {
+   "t": "2026-12-05 06:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-05 06:15",
+   "dept": "sns",
+   "kind": "TikTok",
+   "title": "この保存マーク、元は何？（フロッピーディスクの容量）"
+  },
+  {
+   "t": "2026-12-05",
+   "dept": "studio",
+   "kind": "note",
+   "title": "127QRコードは汚れても読めるのはなぜ？"
+  },
   {
    "t": "2026-12-04 23:15",
    "dept": "sns",
@@ -1415,101 +1456,6 @@
   },
   {
    "t": "2026-12-02 17:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-02 15:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "url": "https://youtu.be/CmfyWV4_0Hc"
-  },
-  {
-   "t": "2026-12-02 12:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "10円玉が実は最強!? 硬貨を溶かすと何円分？ 1円玉1億枚は1億円より上？",
-   "url": "https://youtu.be/6Lbx3xcIv3o"
-  },
-  {
-   "t": "2026-12-02 12:22",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "送料が10%上がったら、利益は何%減る？（送料と利益の計算）",
-   "url": "https://www.instagram.com/reel/Dgbk_q_hVNw/"
-  },
-  {
-   "t": "2026-12-02 12:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-02 12:15",
-   "dept": "sns",
-   "kind": "TikTok"
-  },
-  {
-   "t": "2026-12-02 10:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "電車で一番空いてるのは何車両目？（号車ごとの混み方）",
-   "url": "https://youtu.be/k8UfrmFiZ4U"
-  },
-  {
-   "t": "2026-12-02 07:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "url": "https://youtu.be/sVCuGSS4r9g"
-  },
-  {
-   "t": "2026-12-02 07:22",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "株で10万円もうかったら、税金はいくら？（課税口座とNISAのちがい）",
-   "url": "https://www.instagram.com/reel/DgbCql1KAED/"
-  },
-  {
-   "t": "2026-12-02 06:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-02 06:15",
-   "dept": "sns",
-   "kind": "TikTok"
-  },
-  {
-   "t": "2026-12-01 23:16",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-01 21:15",
-   "dept": "sns",
-   "kind": "TikTok",
-   "title": "「ここがイマイチだね」と言われたら、なんて返す？「転換話法」の使い方"
-  },
-  {
-   "t": "2026-12-01 21:14",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-01 20:41",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "電車で一番空いてるのは何車両目？（号車ごとの混み方）",
-   "url": "https://www.instagram.com/reel/DgZ5bVUyxsW/"
-  },
-  {
-   "t": "2026-12-01 18:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "時給が5%上がったら、お店のもうけは何%減る？（人件費ともうけの計算）",
-   "url": "https://youtu.be/3mjt2AeTA-Y"
-  },
-  {
-   "t": "2026-12-01 17:16",
    "dept": "sns",
    "kind": "Threads"
   }
