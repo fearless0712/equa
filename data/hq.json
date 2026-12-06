@@ -1,7 +1,7 @@
 {
  "about": "EQUA司令塔の公開データ。公開済みの記録から自動で作成。",
- "today": "2026-12-06",
- "built": "2026-12-06 01:55",
+ "today": "2026-12-07",
+ "built": "2026-12-07 00:36",
  "operator": [
   "Eternal Philosophy",
   "EQUA",
@@ -20,7 +20,7 @@
  ],
  "published": {
   "today": 0,
-  "total": 215,
+  "total": 216,
   "kinds_today": {
    "ブログ": 0,
    "無料ツール": 0,
@@ -35,7 +35,7 @@
   "kinds_all": {
    "ブログ": 72,
    "無料ツール": 32,
-   "note": 71,
+   "note": 72,
    "Qiita": 17,
    "はてな": 14,
    "X": 0,
@@ -44,10 +44,6 @@
    "EQUAサイト": 2
   },
   "week": [
-   {
-    "d": "2026-11-30",
-    "n": 1
-   },
    {
     "d": "2026-12-01",
     "n": 1
@@ -70,18 +66,16 @@
    },
    {
     "d": "2026-12-06",
+    "n": 1
+   },
+   {
+    "d": "2026-12-07",
     "n": 0
    }
   ],
   "today_items": []
  },
  "log": [
-  {
-   "d": "11/1",
-   "t": null,
-   "kind": "無料ツール",
-   "s": "無料ツール公開『フリーランス・個人事業主スタジオ（見本）』"
-  },
   {
    "d": "11/1",
    "t": null,
@@ -435,6 +429,12 @@
    "t": null,
    "kind": "note",
    "s": "note公開『127QRコードは汚れても読めるのはなぜ？』"
+  },
+  {
+   "d": "12/6",
+   "t": null,
+   "kind": "note",
+   "s": "note公開『128ChatGPTは同じ質問でも毎回答えが違うのはなぜ？』"
   }
  ],
  "queue": {
@@ -750,12 +750,12 @@
     {
      "k": "threads",
      "today": 0,
-     "total": 158
+     "total": 161
     },
     {
      "k": "ig",
      "today": 0,
-     "total": 104,
+     "total": 107,
      "queued": 4
     },
     {
@@ -766,59 +766,59 @@
     {
      "k": "tiktok",
      "today": 0,
-     "total": 83
+     "total": 86
     },
     {
      "k": "yt",
      "today": 0,
-     "total": 142,
+     "total": 148,
      "queued": 0
     }
    ],
    "recent": [
     {
-     "d": "2026-12-05",
+     "d": "2026-12-06",
      "kind": "Instagram",
-     "title": "ネットの住所（IPアドレス）は全部で何個ある？（IPv4とIPv6の数）",
-     "url": "https://www.instagram.com/reel/DgkNx7oRikh/"
+     "title": "100万円をドルにして、すぐ円に戻すといくら減る？（外貨の両替手数料は往復でかかる）",
+     "url": "https://www.instagram.com/reel/DgmyvYgNHqe/"
     },
     {
-     "d": "2026-12-05",
+     "d": "2026-12-06",
      "kind": "Instagram",
-     "title": "物価が毎年2%上がると、100万円は10年後いくら分？（インフレとお金の価値）",
-     "url": "https://www.instagram.com/reel/DgjToYoR_lW/"
+     "title": "Excelは何行まで入る？（最大行数と列数）",
+     "url": "https://www.instagram.com/reel/Dgl7oFmBNeB/"
     },
     {
-     "d": "2026-12-05",
-     "kind": "YouTube",
-     "title": "スマホの指紋認証、他人の指で開いてしまう確率は？（指紋認証と顔認証の安全性）",
-     "url": "https://youtu.be/SnEHEVoNQ1o"
-    },
-    {
-     "d": "2026-12-05",
-     "kind": "YouTube",
-     "title": "取引所がハッキングされたら、預けた仮想通貨はどうなる？（取引所に置く・自分で持つの違い）",
-     "url": "https://youtu.be/GyZoIZLL5TI"
-    },
-    {
-     "d": "2026-12-05",
-     "kind": "YouTube",
-     "title": "ポイント5%をつけたら、お店の利益は何%減る？（ポイント還元と利益の計算）",
-     "url": "https://youtu.be/PKeg9ibYeLY"
-    },
-    {
-     "d": "2026-12-04",
+     "d": "2026-12-06",
      "kind": "Instagram",
-     "title": "取引所がハッキングされたら、預けた仮想通貨はどうなる？（取引所に置く・自分で持つの違い）",
-     "url": "https://www.instagram.com/reel/Dgho-WCJjHS/"
+     "title": "ATMの手数料110円、1万円おろすと何%？（引き出し手数料と預金の利息）",
+     "url": "https://www.instagram.com/reel/DglYhMQKTBR/"
+    },
+    {
+     "d": "2026-12-06",
+     "kind": "YouTube",
+     "title": "月980円と年9,800円、どっちが得？",
+     "url": "https://youtu.be/SrMStIMMOQQ"
+    },
+    {
+     "d": "2026-12-06",
+     "kind": "YouTube",
+     "title": "Excelは何行まで入る？（最大行数と列数）",
+     "url": "https://youtu.be/SQ5sFoZsrak"
+    },
+    {
+     "d": "2026-12-06",
+     "kind": "YouTube",
+     "title": "ATMの手数料110円、1万円おろすと何%？（引き出し手数料と預金の利息）",
+     "url": "https://youtu.be/t674f89fZGw"
     }
    ],
    "week": [
     16,
     16,
-    16,
     14,
     3,
+    15,
     15,
     0
    ]
@@ -833,7 +833,7 @@
     {
      "k": "reels",
      "today": 0,
-     "total": 108
+     "total": 111
     },
     {
      "k": "long",
@@ -844,10 +844,15 @@
     {
      "k": "note",
      "today": 0,
-     "total": 71
+     "total": 72
     }
    ],
    "recent": [
+    {
+     "d": "2026-12-06",
+     "kind": "note",
+     "title": "128ChatGPTは同じ質問でも毎回答えが違うのはなぜ？"
+    },
     {
      "d": "2026-12-05",
      "kind": "note",
@@ -864,11 +869,6 @@
      "title": "125電子レンジを使うとWi-Fiが切れるのはなぜ？2.4GHzと5GHzの違いと選び方"
     },
     {
-     "d": "2026-11-30",
-     "kind": "note",
-     "title": "124Suicaは電池がないのになぜ動く？ICカードが改札機から電気をもらう仕組み"
-    },
-    {
      "d": "2026-11-25",
      "kind": "YouTube",
      "title": "・もしも検証",
@@ -883,10 +883,10 @@
    ],
    "week": [
     1,
-    1,
     0,
     1,
     0,
+    1,
     1,
     0
    ]
@@ -1061,15 +1061,11 @@
  "kpi": [
   {
    "id": "ig_followers",
-   "v": 5144,
-   "delta": 21,
-   "prev_d": "2026-12-04",
-   "asof": "2026-12-05",
+   "v": 5164,
+   "delta": 20,
+   "prev_d": "2026-12-05",
+   "asof": "2026-12-06",
    "series": [
-    {
-     "d": "2026-11-17",
-     "v": 3869
-    },
     {
      "d": "2026-11-18",
      "v": 3948
@@ -1121,26 +1117,26 @@
     {
      "d": "2026-12-05",
      "v": 5144
+    },
+    {
+     "d": "2026-12-06",
+     "v": 5164
     }
    ]
   },
   {
    "id": "week_published",
-   "v": 43,
+   "v": 44,
    "breakdown": {
     "reels": 15,
-    "shorts": 24,
+    "shorts": 25,
     "long": 0,
     "note": 4,
     "blog": 0,
     "tools": 0
    },
-   "asof": "2026-12-06",
+   "asof": "2026-12-07",
    "series": [
-    {
-     "d": "2026-11-30",
-     "v": 9
-    },
     {
      "d": "2026-12-01",
      "v": 9
@@ -1163,6 +1159,10 @@
     },
     {
      "d": "2026-12-06",
+     "v": 10
+    },
+    {
+     "d": "2026-12-07",
      "v": 0
     }
    ]
@@ -1170,12 +1170,8 @@
   {
    "id": "tools_total",
    "v": 32,
-   "asof": "2026-12-06",
+   "asof": "2026-12-07",
    "series": [
-    {
-     "d": "2026-11-23",
-     "v": 32
-    },
     {
      "d": "2026-11-24",
      "v": 32
@@ -1227,6 +1223,10 @@
     {
      "d": "2026-12-06",
      "v": 32
+    },
+    {
+     "d": "2026-12-07",
+     "v": 32
     }
    ]
   },
@@ -1236,6 +1236,106 @@
   }
  ],
  "activity": [
+  {
+   "t": "2026-12-06 23:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-06 21:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-12-06 20:53",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "100万円をドルにして、すぐ円に戻すといくら減る？（外貨の両替手数料は往復でかかる）",
+   "url": "https://www.instagram.com/reel/DgmyvYgNHqe/"
+  },
+  {
+   "t": "2026-12-06 18:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "月980円と年9,800円、どっちが得？",
+   "url": "https://youtu.be/SrMStIMMOQQ"
+  },
+  {
+   "t": "2026-12-06 15:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "Excelは何行まで入る？（最大行数と列数）",
+   "url": "https://youtu.be/SQ5sFoZsrak"
+  },
+  {
+   "t": "2026-12-06 12:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "Excelは何行まで入る？（最大行数と列数）",
+   "url": "https://www.instagram.com/reel/Dgl7oFmBNeB/"
+  },
+  {
+   "t": "2026-12-06 12:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "ATMの手数料110円、1万円おろすと何%？（引き出し手数料と預金の利息）",
+   "url": "https://youtu.be/t674f89fZGw"
+  },
+  {
+   "t": "2026-12-06 12:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-06 12:15",
+   "dept": "sns",
+   "kind": "TikTok",
+   "title": "スマホの指紋認証、他人の指で開いてしまう確率は？（指紋認証と顔認証の安全性）"
+  },
+  {
+   "t": "2026-12-06 10:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "ネットの住所（IPアドレス）は全部で何個ある？（IPv4とIPv6の数）",
+   "url": "https://youtu.be/pV_k88c-IEE"
+  },
+  {
+   "t": "2026-12-06 10:07",
+   "dept": "sns",
+   "kind": "YouTube",
+   "url": "https://youtu.be/62Mf694Wu04"
+  },
+  {
+   "t": "2026-12-06 07:45",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "ATMの手数料110円、1万円おろすと何%？（引き出し手数料と預金の利息）",
+   "url": "https://www.instagram.com/reel/DglYhMQKTBR/"
+  },
+  {
+   "t": "2026-12-06 07:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "物価が毎年2%上がると、100万円は10年後いくら分？（インフレとお金の価値）",
+   "url": "https://youtu.be/PLSBnhqJMYc"
+  },
+  {
+   "t": "2026-12-06 06:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-06 06:15",
+   "dept": "sns",
+   "kind": "TikTok",
+   "title": "スマホの白い画面を拡大すると、何色？（約1677万色の正体）"
+  },
+  {
+   "t": "2026-12-06",
+   "dept": "studio",
+   "kind": "note",
+   "title": "128ChatGPTは同じ質問でも毎回答えが違うのはなぜ？"
+  },
   {
    "t": "2026-12-05 23:16",
    "dept": "sns",
@@ -1372,103 +1472,6 @@
   },
   {
    "t": "2026-12-03 17:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-03 15:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "リピート客（また来てくれるお客さん）が10人増えたら、利益は何%増える？（リピートと広告費…",
-   "url": "https://youtu.be/XCJA4qUFlrM"
-  },
-  {
-   "t": "2026-12-03 12:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "配当利回り3%の株、株価が25%下がったら利回りは何%？（配当利回りと株価の関係）",
-   "url": "https://youtu.be/vtxgHVRBjrs"
-  },
-  {
-   "t": "2026-12-03 12:20",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "ポイント5%をつけたら、お店の利益は何%減る？（ポイント還元と利益の計算）",
-   "url": "https://www.instagram.com/reel/DgeJoHgi_Or/"
-  },
-  {
-   "t": "2026-12-03 12:17",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-03 12:15",
-   "dept": "sns",
-   "kind": "TikTok"
-  },
-  {
-   "t": "2026-12-03 10:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "送料が10%上がったら、利益は何%減る？（送料と利益の計算）",
-   "url": "https://youtu.be/HNyuhwKcWHg"
-  },
-  {
-   "t": "2026-12-03 07:52",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "配当利回り3%の株、株価が25%下がったら利回りは何%？（配当利回りと株価の関係）",
-   "url": "https://www.instagram.com/reel/Dgdq53uM25p/"
-  },
-  {
-   "t": "2026-12-03 07:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "url": "https://youtu.be/eSSC4c_6KrI"
-  },
-  {
-   "t": "2026-12-03 06:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-03",
-   "dept": "studio",
-   "kind": "note",
-   "title": "126Chromeの更新は再起動しないと反映されない？229件の安全修正が出た今、更新の確…"
-  },
-  {
-   "t": "2026-12-02 23:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-02 21:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-02 21:15",
-   "dept": "sns",
-   "kind": "TikTok",
-   "title": "初対面の人が本音を話してくれないとき、どうする？「開放話法」の使い方"
-  },
-  {
-   "t": "2026-12-02 20:42",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "リピート客（また来てくれるお客さん）が10人増えたら、利益は何%増える？（リピートと広告費…",
-   "url": "https://www.instagram.com/reel/DgceOV_hj1x/"
-  },
-  {
-   "t": "2026-12-02 18:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "株で10万円もうかったら、税金はいくら？（課税口座とNISAのちがい）",
-   "url": "https://youtu.be/JQm1DN-ARcI"
-  },
-  {
-   "t": "2026-12-02 17:15",
    "dept": "sns",
    "kind": "Threads"
   }
