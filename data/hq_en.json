@@ -1,7 +1,7 @@
 {
  "about": "EQUA HQ public data. Built automatically from published records.",
- "today": "2026-12-08",
- "built": "2026-12-08 00:39",
+ "today": "2026-12-09",
+ "built": "2026-12-09 00:44",
  "operator": [
   "Eternal Philosophy",
   "EQUA",
@@ -20,7 +20,7 @@
  ],
  "published": {
   "today": 0,
-  "total": 217,
+  "total": 218,
   "kinds_today": {
    "Blog": 0,
    "Free tools": 0,
@@ -35,7 +35,7 @@
   "kinds_all": {
    "Blog": 72,
    "Free tools": 32,
-   "note": 73,
+   "note": 74,
    "Qiita": 17,
    "Hatena": 14,
    "X": 0,
@@ -44,10 +44,6 @@
    "EQUA site": 2
   },
   "week": [
-   {
-    "d": "2026-12-02",
-    "n": 0
-   },
    {
     "d": "2026-12-03",
     "n": 1
@@ -70,18 +66,16 @@
    },
    {
     "d": "2026-12-08",
+    "n": 1
+   },
+   {
+    "d": "2026-12-09",
     "n": 0
    }
   ],
   "today_items": []
  },
  "log": [
-  {
-   "d": "11/2",
-   "t": null,
-   "kind": "note",
-   "s": "note article published: “実録Day19（有料）”"
-  },
   {
    "d": "11/2",
    "t": null,
@@ -435,6 +429,12 @@
    "t": null,
    "kind": "note",
    "s": "note article published: “129動画1時間で何ギガ使う？”"
+  },
+  {
+   "d": "12/8",
+   "t": null,
+   "kind": "note",
+   "s": "note article published: “130iPhoneの写真（HEIC）がWindowsで開けないのはなぜ？”"
   }
  ],
  "queue": {
@@ -736,13 +736,13 @@
     {
      "k": "threads",
      "today": 0,
-     "total": 166
+     "total": 171
     },
     {
      "k": "ig",
      "today": 0,
-     "total": 110,
-     "queued": 4
+     "total": 112,
+     "queued": 15
     },
     {
      "k": "x",
@@ -752,60 +752,60 @@
     {
      "k": "tiktok",
      "today": 0,
-     "total": 89
+     "total": 92
     },
     {
      "k": "yt",
      "today": 0,
-     "total": 154,
+     "total": 159,
      "queued": 0
     }
    ],
    "recent": [
     {
-     "d": "2026-12-07",
+     "d": "2026-12-08",
      "kind": "Instagram",
-     "title": "金利が0.5%上がると、3,000万円の住宅ローンはいくら増える？（金利と返済額の計算）",
-     "url": "https://www.instagram.com/reel/DgpXXNdBEm0/"
+     "title": "仕入れ700円の商品を1個なくしたら、何個売れば取り戻せる？（万引き・破損のロスと粗利の計…",
+     "url": "https://www.instagram.com/reel/DgrFVsos82D/"
     },
     {
-     "d": "2026-12-07",
+     "d": "2026-12-08",
      "kind": "Instagram",
-     "title": "割引と消費税、先に計算すると安いのはどっち？（2割引きと税込価格の計算）",
-     "url": "https://www.instagram.com/reel/Dgogbhjoenb/"
+     "title": "この絵文字1つ、中身は何文字？（絵文字の文字数とデータ量）",
+     "url": "https://www.instagram.com/reel/Dgqh2IJgxib/"
     },
     {
-     "d": "2026-12-07",
-     "kind": "Instagram",
-     "title": "このURL、本物？ 偽物のURLの見分け方（URLは右から読む）",
-     "url": "https://www.instagram.com/reel/Dgn9GiWhApw/"
-    },
-    {
-     "d": "2026-12-07",
+     "d": "2026-12-08",
      "kind": "YouTube",
-     "title": "「前年比+50%」と「+5ポイント」は違う",
-     "url": "https://youtu.be/8h6svuZ6vgc"
+     "title": "k-means法とは？ お客さんを自動でグループ分けするとき、グループの数は誰が決める？",
+     "url": "https://youtu.be/HeruY-L56Zk"
     },
     {
-     "d": "2026-12-07",
+     "d": "2026-12-08",
      "kind": "YouTube",
-     "title": "割引と消費税、先に計算すると安いのはどっち？（2割引きと税込価格の計算）",
-     "url": "https://youtu.be/dbkid1z-B7Y"
+     "title": "仕入れ700円の商品を1個なくしたら、何個売れば取り戻せる？（万引き・破損のロスと粗利の計…",
+     "url": "https://youtu.be/pkoxfBfW5Uo"
     },
     {
-     "d": "2026-12-07",
+     "d": "2026-12-08",
      "kind": "YouTube",
-     "title": "このURL、本物？ 偽物のURLの見分け方（URLは右から読む）",
-     "url": "https://youtu.be/hiCRsd_Zah8"
+     "title": "この絵文字1つ、中身は何文字？（絵文字の文字数とデータ量）",
+     "url": "https://youtu.be/BLDVoQ0PeWg"
+    },
+    {
+     "d": "2026-12-08",
+     "kind": "YouTube",
+     "title": "Excelで外れ値を見つけるには？ 0が1つ多い入力ミスで、平均はどうなる？",
+     "url": "https://youtu.be/flHcYp41NqA"
     }
    ],
    "week": [
-    16,
     14,
     3,
     15,
     15,
     17,
+    15,
     0
    ]
   },
@@ -819,7 +819,7 @@
     {
      "k": "reels",
      "today": 0,
-     "total": 114
+     "total": 127
     },
     {
      "k": "long",
@@ -830,10 +830,15 @@
     {
      "k": "note",
      "today": 0,
-     "total": 73
+     "total": 74
     }
    ],
    "recent": [
+    {
+     "d": "2026-12-08",
+     "kind": "note",
+     "title": "130iPhoneの写真（HEIC）がWindowsで開けないのはなぜ？"
+    },
     {
      "d": "2026-12-07",
      "kind": "note",
@@ -850,11 +855,6 @@
      "title": "127QRコードは汚れても読めるのはなぜ？"
     },
     {
-     "d": "2026-12-03",
-     "kind": "note",
-     "title": "126Chromeの更新は再起動しないと反映されない？229件の安全修正が出た今、更新の確…"
-    },
-    {
      "d": "2026-11-25",
      "kind": "YouTube",
      "title": "・もしも検証",
@@ -868,9 +868,9 @@
     }
    ],
    "week": [
-    0,
     1,
     0,
+    1,
     1,
     1,
     1,
@@ -1047,15 +1047,11 @@
  "kpi": [
   {
    "id": "ig_followers",
-   "v": 5179,
-   "delta": 15,
-   "prev_d": "2026-12-06",
-   "asof": "2026-12-07",
+   "v": 5197,
+   "delta": 18,
+   "prev_d": "2026-12-07",
+   "asof": "2026-12-08",
    "series": [
-    {
-     "d": "2026-11-20",
-     "v": 4129
-    },
     {
      "d": "2026-11-21",
      "v": 4228
@@ -1107,6 +1103,71 @@
     {
      "d": "2026-12-07",
      "v": 5179
+    },
+    {
+     "d": "2026-12-08",
+     "v": 5197
+    }
+   ]
+  },
+  {
+   "id": "tt_followers",
+   "v": 27,
+   "delta": -5424,
+   "prev_d": "2026-11-28",
+   "asof": "2026-12-08",
+   "series": [
+    {
+     "d": "2026-11-15",
+     "v": 5448
+    },
+    {
+     "d": "2026-11-16",
+     "v": 5447
+    },
+    {
+     "d": "2026-11-18",
+     "v": 5446
+    },
+    {
+     "d": "2026-11-20",
+     "v": 5446
+    },
+    {
+     "d": "2026-11-21",
+     "v": 5446
+    },
+    {
+     "d": "2026-11-22",
+     "v": 5444
+    },
+    {
+     "d": "2026-11-23",
+     "v": 5444
+    },
+    {
+     "d": "2026-11-24",
+     "v": 5444
+    },
+    {
+     "d": "2026-11-25",
+     "v": 5446
+    },
+    {
+     "d": "2026-11-26",
+     "v": 5446
+    },
+    {
+     "d": "2026-11-27",
+     "v": 5447
+    },
+    {
+     "d": "2026-11-28",
+     "v": 5451
+    },
+    {
+     "d": "2026-12-08",
+     "v": 27
     }
    ]
   },
@@ -1114,19 +1175,15 @@
    "id": "week_published",
    "v": 45,
    "breakdown": {
-    "reels": 15,
+    "reels": 14,
     "shorts": 26,
     "long": 0,
-    "note": 4,
+    "note": 5,
     "blog": 0,
     "tools": 0
    },
-   "asof": "2026-12-08",
+   "asof": "2026-12-09",
    "series": [
-    {
-     "d": "2026-12-02",
-     "v": 8
-    },
     {
      "d": "2026-12-03",
      "v": 8
@@ -1149,6 +1206,10 @@
     },
     {
      "d": "2026-12-08",
+     "v": 8
+    },
+    {
+     "d": "2026-12-09",
      "v": 0
     }
    ]
@@ -1156,12 +1217,8 @@
   {
    "id": "tools_total",
    "v": 32,
-   "asof": "2026-12-08",
+   "asof": "2026-12-09",
    "series": [
-    {
-     "d": "2026-11-25",
-     "v": 32
-    },
     {
      "d": "2026-11-26",
      "v": 32
@@ -1213,6 +1270,10 @@
     {
      "d": "2026-12-08",
      "v": 32
+    },
+    {
+     "d": "2026-12-09",
+     "v": 32
     }
    ]
   },
@@ -1222,6 +1283,101 @@
   }
  ],
  "activity": [
+  {
+   "t": "2026-12-08 23:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-08 21:18",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-08 21:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-12-08 18:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "k-means法とは？ お客さんを自動でグループ分けするとき、グループの数は誰が決める？",
+   "url": "https://youtu.be/HeruY-L56Zk"
+  },
+  {
+   "t": "2026-12-08 17:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-08 15:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "仕入れ700円の商品を1個なくしたら、何個売れば取り戻せる？（万引き・破損のロスと粗利の計…",
+   "url": "https://youtu.be/pkoxfBfW5Uo"
+  },
+  {
+   "t": "2026-12-08 12:53",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "仕入れ700円の商品を1個なくしたら、何個売れば取り戻せる？（万引き・破損のロスと粗利の計…",
+   "url": "https://www.instagram.com/reel/DgrFVsos82D/"
+  },
+  {
+   "t": "2026-12-08 12:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "この絵文字1つ、中身は何文字？（絵文字の文字数とデータ量）",
+   "url": "https://youtu.be/BLDVoQ0PeWg"
+  },
+  {
+   "t": "2026-12-08 12:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-08 12:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-12-08 10:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "Excelで外れ値を見つけるには？ 0が1つ多い入力ミスで、平均はどうなる？",
+   "url": "https://youtu.be/flHcYp41NqA"
+  },
+  {
+   "t": "2026-12-08 07:42",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "この絵文字1つ、中身は何文字？（絵文字の文字数とデータ量）",
+   "url": "https://www.instagram.com/reel/Dgqh2IJgxib/"
+  },
+  {
+   "t": "2026-12-08 07:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "金利が0.5%上がると、3,000万円の住宅ローンはいくら増える？（金利と返済額の計算）",
+   "url": "https://youtu.be/FCW81DtahaI"
+  },
+  {
+   "t": "2026-12-08 06:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-08 06:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-12-08",
+   "dept": "studio",
+   "kind": "note",
+   "title": "130iPhoneの写真（HEIC）がWindowsで開けないのはなぜ？"
+  },
   {
    "t": "2026-12-07 23:16",
    "dept": "sns",
@@ -1366,102 +1522,6 @@
    "kind": "Instagram",
    "title": "Excelは何行まで入る？（最大行数と列数）",
    "url": "https://www.instagram.com/reel/Dgl7oFmBNeB/"
-  },
-  {
-   "t": "2026-12-06 12:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "ATMの手数料110円、1万円おろすと何%？（引き出し手数料と預金の利息）",
-   "url": "https://youtu.be/t674f89fZGw"
-  },
-  {
-   "t": "2026-12-06 12:16",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-06 12:15",
-   "dept": "sns",
-   "kind": "TikTok",
-   "title": "スマホの指紋認証、他人の指で開いてしまう確率は？（指紋認証と顔認証の安全性）"
-  },
-  {
-   "t": "2026-12-06 10:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "ネットの住所（IPアドレス）は全部で何個ある？（IPv4とIPv6の数）",
-   "url": "https://youtu.be/pV_k88c-IEE"
-  },
-  {
-   "t": "2026-12-06 10:07",
-   "dept": "sns",
-   "kind": "YouTube",
-   "url": "https://youtu.be/62Mf694Wu04"
-  },
-  {
-   "t": "2026-12-06 07:45",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "ATMの手数料110円、1万円おろすと何%？（引き出し手数料と預金の利息）",
-   "url": "https://www.instagram.com/reel/DglYhMQKTBR/"
-  },
-  {
-   "t": "2026-12-06 07:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "物価が毎年2%上がると、100万円は10年後いくら分？（インフレとお金の価値）",
-   "url": "https://youtu.be/PLSBnhqJMYc"
-  },
-  {
-   "t": "2026-12-06 06:16",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-06 06:15",
-   "dept": "sns",
-   "kind": "TikTok",
-   "title": "スマホの白い画面を拡大すると、何色？（約1677万色の正体）"
-  },
-  {
-   "t": "2026-12-06",
-   "dept": "studio",
-   "kind": "note",
-   "title": "128ChatGPTは同じ質問でも毎回答えが違うのはなぜ？"
-  },
-  {
-   "t": "2026-12-05 23:16",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-05 21:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-05 21:15",
-   "dept": "sns",
-   "kind": "TikTok"
-  },
-  {
-   "t": "2026-12-05 20:52",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "ネットの住所（IPアドレス）は全部で何個ある？（IPv4とIPv6の数）",
-   "url": "https://www.instagram.com/reel/DgkNx7oRikh/"
-  },
-  {
-   "t": "2026-12-05 18:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "スマホの指紋認証、他人の指で開いてしまう確率は？（指紋認証と顔認証の安全性）",
-   "url": "https://youtu.be/SnEHEVoNQ1o"
-  },
-  {
-   "t": "2026-12-05 17:15",
-   "dept": "sns",
-   "kind": "Threads"
   }
  ],
  "products": {
