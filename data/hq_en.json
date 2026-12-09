@@ -1,7 +1,7 @@
 {
  "about": "EQUA HQ public data. Built automatically from published records.",
- "today": "2026-12-09",
- "built": "2026-12-09 00:44",
+ "today": "2026-12-10",
+ "built": "2026-12-10 00:22",
  "operator": [
   "Eternal Philosophy",
   "EQUA",
@@ -20,7 +20,7 @@
  ],
  "published": {
   "today": 0,
-  "total": 218,
+  "total": 219,
   "kinds_today": {
    "Blog": 0,
    "Free tools": 0,
@@ -35,7 +35,7 @@
   "kinds_all": {
    "Blog": 72,
    "Free tools": 32,
-   "note": 74,
+   "note": 75,
    "Qiita": 17,
    "Hatena": 14,
    "X": 0,
@@ -44,10 +44,6 @@
    "EQUA site": 2
   },
   "week": [
-   {
-    "d": "2026-12-03",
-    "n": 1
-   },
    {
     "d": "2026-12-04",
     "n": 0
@@ -70,18 +66,16 @@
    },
    {
     "d": "2026-12-09",
+    "n": 1
+   },
+   {
+    "d": "2026-12-10",
     "n": 0
    }
   ],
   "today_items": []
  },
  "log": [
-  {
-   "d": "11/2",
-   "t": null,
-   "kind": "note",
-   "s": "note article published: “足場の面積（無料）”"
-  },
   {
    "d": "11/2",
    "t": null,
@@ -435,6 +429,12 @@
    "t": null,
    "kind": "note",
    "s": "note article published: “130iPhoneの写真（HEIC）がWindowsで開けないのはなぜ？”"
+  },
+  {
+   "d": "12/9",
+   "t": null,
+   "kind": "note",
+   "s": "note article published: “131空港や駅のUSB充電が危ないと言われるのはなぜ？”"
   }
  ],
  "queue": {
@@ -736,13 +736,13 @@
     {
      "k": "threads",
      "today": 0,
-     "total": 171
+     "total": 175
     },
     {
      "k": "ig",
      "today": 0,
-     "total": 112,
-     "queued": 15
+     "total": 114,
+     "queued": 13
     },
     {
      "k": "x",
@@ -752,16 +752,40 @@
     {
      "k": "tiktok",
      "today": 0,
-     "total": 92
+     "total": 94
     },
     {
      "k": "yt",
      "today": 0,
-     "total": 159,
+     "total": 161,
      "queued": 0
     }
    ],
    "recent": [
+    {
+     "d": "2026-12-09",
+     "kind": "Instagram",
+     "title": "1万円の福袋に定価2万円分、お店は損してる？（福袋の原価と粗利の計算）",
+     "url": "https://www.instagram.com/reel/DgtqGJCBb7g/"
+    },
+    {
+     "d": "2026-12-09",
+     "kind": "Instagram",
+     "title": "1割安く200個仕入れたら、何個売れれば得？（まとめ仕入れの値引きと利益の計算）",
+     "url": "https://www.instagram.com/reel/DgtGl0mhATw/"
+    },
+    {
+     "d": "2026-12-09",
+     "kind": "YouTube",
+     "title": "1万円の福袋に定価2万円分、お店は損してる？（福袋の原価と粗利の計算）",
+     "url": "https://youtu.be/f3b9olpMg78"
+    },
+    {
+     "d": "2026-12-09",
+     "kind": "YouTube",
+     "title": "1割安く200個仕入れたら、何個売れれば得？（まとめ仕入れの値引きと利益の計算）",
+     "url": "https://youtu.be/Uh6HfnZ0miU"
+    },
     {
      "d": "2026-12-08",
      "kind": "Instagram",
@@ -773,39 +797,15 @@
      "kind": "Instagram",
      "title": "この絵文字1つ、中身は何文字？（絵文字の文字数とデータ量）",
      "url": "https://www.instagram.com/reel/Dgqh2IJgxib/"
-    },
-    {
-     "d": "2026-12-08",
-     "kind": "YouTube",
-     "title": "k-means法とは？ お客さんを自動でグループ分けするとき、グループの数は誰が決める？",
-     "url": "https://youtu.be/HeruY-L56Zk"
-    },
-    {
-     "d": "2026-12-08",
-     "kind": "YouTube",
-     "title": "仕入れ700円の商品を1個なくしたら、何個売れば取り戻せる？（万引き・破損のロスと粗利の計…",
-     "url": "https://youtu.be/pkoxfBfW5Uo"
-    },
-    {
-     "d": "2026-12-08",
-     "kind": "YouTube",
-     "title": "この絵文字1つ、中身は何文字？（絵文字の文字数とデータ量）",
-     "url": "https://youtu.be/BLDVoQ0PeWg"
-    },
-    {
-     "d": "2026-12-08",
-     "kind": "YouTube",
-     "title": "Excelで外れ値を見つけるには？ 0が1つ多い入力ミスで、平均はどうなる？",
-     "url": "https://youtu.be/flHcYp41NqA"
     }
    ],
    "week": [
-    14,
     3,
     15,
     15,
     17,
     15,
+    10,
     0
    ]
   },
@@ -830,10 +830,15 @@
     {
      "k": "note",
      "today": 0,
-     "total": 74
+     "total": 75
     }
    ],
    "recent": [
+    {
+     "d": "2026-12-09",
+     "kind": "note",
+     "title": "131空港や駅のUSB充電が危ないと言われるのはなぜ？"
+    },
     {
      "d": "2026-12-08",
      "kind": "note",
@@ -850,11 +855,6 @@
      "title": "128ChatGPTは同じ質問でも毎回答えが違うのはなぜ？"
     },
     {
-     "d": "2026-12-05",
-     "kind": "note",
-     "title": "127QRコードは汚れても読めるのはなぜ？"
-    },
-    {
      "d": "2026-11-25",
      "kind": "YouTube",
      "title": "・もしも検証",
@@ -868,8 +868,8 @@
     }
    ],
    "week": [
-    1,
     0,
+    1,
     1,
     1,
     1,
@@ -1047,15 +1047,11 @@
  "kpi": [
   {
    "id": "ig_followers",
-   "v": 5197,
+   "v": 5215,
    "delta": 18,
-   "prev_d": "2026-12-07",
-   "asof": "2026-12-08",
+   "prev_d": "2026-12-08",
+   "asof": "2026-12-09",
    "series": [
-    {
-     "d": "2026-11-21",
-     "v": 4228
-    },
     {
      "d": "2026-11-22",
      "v": 4338
@@ -1107,15 +1103,19 @@
     {
      "d": "2026-12-08",
      "v": 5197
+    },
+    {
+     "d": "2026-12-09",
+     "v": 5215
     }
    ]
   },
   {
    "id": "tt_followers",
    "v": 27,
-   "delta": -5424,
-   "prev_d": "2026-11-28",
-   "asof": "2026-12-08",
+   "delta": 0,
+   "prev_d": "2026-12-08",
+   "asof": "2026-12-09",
    "series": [
     {
      "d": "2026-11-15",
@@ -1168,26 +1168,26 @@
     {
      "d": "2026-12-08",
      "v": 27
+    },
+    {
+     "d": "2026-12-09",
+     "v": 27
     }
    ]
   },
   {
    "id": "week_published",
-   "v": 45,
+   "v": 42,
    "breakdown": {
-    "reels": 14,
-    "shorts": 26,
+    "reels": 13,
+    "shorts": 24,
     "long": 0,
     "note": 5,
     "blog": 0,
     "tools": 0
    },
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "series": [
-    {
-     "d": "2026-12-03",
-     "v": 8
-    },
     {
      "d": "2026-12-04",
      "v": 1
@@ -1210,6 +1210,10 @@
     },
     {
      "d": "2026-12-09",
+     "v": 5
+    },
+    {
+     "d": "2026-12-10",
      "v": 0
     }
    ]
@@ -1217,12 +1221,8 @@
   {
    "id": "tools_total",
    "v": 32,
-   "asof": "2026-12-09",
+   "asof": "2026-12-10",
    "series": [
-    {
-     "d": "2026-11-26",
-     "v": 32
-    },
     {
      "d": "2026-11-27",
      "v": 32
@@ -1274,6 +1274,10 @@
     {
      "d": "2026-12-09",
      "v": 32
+    },
+    {
+     "d": "2026-12-10",
+     "v": 32
     }
    ]
   },
@@ -1283,6 +1287,70 @@
   }
  ],
  "activity": [
+  {
+   "t": "2026-12-09 23:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-09 21:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-09 21:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-12-09 18:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "1万円の福袋に定価2万円分、お店は損してる？（福袋の原価と粗利の計算）",
+   "url": "https://youtu.be/f3b9olpMg78"
+  },
+  {
+   "t": "2026-12-09 12:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "1万円の福袋に定価2万円分、お店は損してる？（福袋の原価と粗利の計算）",
+   "url": "https://www.instagram.com/reel/DgtqGJCBb7g/"
+  },
+  {
+   "t": "2026-12-09 12:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "1割安く200個仕入れたら、何個売れれば得？（まとめ仕入れの値引きと利益の計算）",
+   "url": "https://youtu.be/Uh6HfnZ0miU"
+  },
+  {
+   "t": "2026-12-09 12:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-09 12:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-12-09 07:42",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "1割安く200個仕入れたら、何個売れれば得？（まとめ仕入れの値引きと利益の計算）",
+   "url": "https://www.instagram.com/reel/DgtGl0mhATw/"
+  },
+  {
+   "t": "2026-12-09 06:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-09",
+   "dept": "studio",
+   "kind": "note",
+   "title": "131空港や駅のUSB充電が危ないと言われるのはなぜ？"
+  },
   {
    "t": "2026-12-08 23:15",
    "dept": "sns",
@@ -1454,74 +1522,6 @@
    "kind": "YouTube",
    "title": "100メガの回線で、1ギガのファイルは何秒？",
    "url": "https://youtu.be/Muzg01cnfsA"
-  },
-  {
-   "t": "2026-12-07 07:42",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "このURL、本物？ 偽物のURLの見分け方（URLは右から読む）",
-   "url": "https://www.instagram.com/reel/Dgn9GiWhApw/"
-  },
-  {
-   "t": "2026-12-07 07:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "100万円をドルにして、すぐ円に戻すといくら減る？（外貨の両替手数料は往復でかかる）",
-   "url": "https://youtu.be/0Maf_3o6Gdg"
-  },
-  {
-   "t": "2026-12-07 06:20",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-07 06:15",
-   "dept": "sns",
-   "kind": "TikTok"
-  },
-  {
-   "t": "2026-12-07",
-   "dept": "studio",
-   "kind": "note",
-   "title": "129動画1時間で何ギガ使う？"
-  },
-  {
-   "t": "2026-12-06 23:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-06 21:15",
-   "dept": "sns",
-   "kind": "TikTok"
-  },
-  {
-   "t": "2026-12-06 20:53",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "100万円をドルにして、すぐ円に戻すといくら減る？（外貨の両替手数料は往復でかかる）",
-   "url": "https://www.instagram.com/reel/DgmyvYgNHqe/"
-  },
-  {
-   "t": "2026-12-06 18:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "月980円と年9,800円、どっちが得？",
-   "url": "https://youtu.be/SrMStIMMOQQ"
-  },
-  {
-   "t": "2026-12-06 15:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "Excelは何行まで入る？（最大行数と列数）",
-   "url": "https://youtu.be/SQ5sFoZsrak"
-  },
-  {
-   "t": "2026-12-06 12:52",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "Excelは何行まで入る？（最大行数と列数）",
-   "url": "https://www.instagram.com/reel/Dgl7oFmBNeB/"
   }
  ],
  "products": {
