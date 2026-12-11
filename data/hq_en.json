@@ -1,7 +1,7 @@
 {
  "about": "EQUA HQ public data. Built automatically from published records.",
- "today": "2026-12-11",
- "built": "2026-12-11 00:19",
+ "today": "2026-12-12",
+ "built": "2026-12-12 00:20",
  "operator": [
   "Eternal Philosophy",
   "EQUA",
@@ -20,7 +20,7 @@
  ],
  "published": {
   "today": 0,
-  "total": 220,
+  "total": 221,
   "kinds_today": {
    "Blog": 0,
    "Free tools": 0,
@@ -35,7 +35,7 @@
   "kinds_all": {
    "Blog": 72,
    "Free tools": 32,
-   "note": 76,
+   "note": 77,
    "Qiita": 17,
    "Hatena": 14,
    "X": 0,
@@ -44,10 +44,6 @@
    "EQUA site": 2
   },
   "week": [
-   {
-    "d": "2026-12-05",
-    "n": 1
-   },
    {
     "d": "2026-12-06",
     "n": 1
@@ -70,18 +66,16 @@
    },
    {
     "d": "2026-12-11",
+    "n": 1
+   },
+   {
+    "d": "2026-12-12",
     "n": 0
    }
   ],
   "today_items": []
  },
  "log": [
-  {
-   "d": "11/2",
-   "t": null,
-   "kind": "note",
-   "s": "note article published: “在庫日数（無料）”"
-  },
   {
    "d": "11/3",
    "t": null,
@@ -435,6 +429,12 @@
    "t": null,
    "kind": "note",
    "s": "note article published: “132冬にスマホの電池が急に減るのはなぜ？”"
+  },
+  {
+   "d": "12/11",
+   "t": null,
+   "kind": "note",
+   "s": "note article published: “133「Cookieを受け入れますか」と出るのはなぜ？”"
   }
  ],
  "queue": {
@@ -735,13 +735,13 @@
     {
      "k": "threads",
      "today": 0,
-     "total": 180
+     "total": 185
     },
     {
      "k": "ig",
      "today": 0,
-     "total": 116,
-     "queued": 11
+     "total": 117,
+     "queued": 10
     },
     {
      "k": "x",
@@ -751,16 +751,28 @@
     {
      "k": "tiktok",
      "today": 0,
-     "total": 97
+     "total": 100
     },
     {
      "k": "yt",
      "today": 0,
-     "total": 163,
+     "total": 164,
      "queued": 0
     }
    ],
    "recent": [
+    {
+     "d": "2026-12-11",
+     "kind": "Instagram",
+     "title": "卸値6掛けと、自分で売って手数料15%。手元に残るのはどっち？（卸と直販の利益の計算）",
+     "url": "https://www.instagram.com/reel/Dgyzn_ziVKo/"
+    },
+    {
+     "d": "2026-12-11",
+     "kind": "YouTube",
+     "title": "卸値6掛けと、自分で売って手数料15%。手元に残るのはどっち？（卸と直販の利益の計算）",
+     "url": "https://youtu.be/XVGO5DxI_3Y"
+    },
     {
      "d": "2026-12-10",
      "kind": "Instagram",
@@ -784,27 +796,15 @@
      "kind": "YouTube",
      "title": "原価率30%の店で3割引きセール、粗利は何%残る？（値引きと粗利の計算）",
      "url": "https://youtu.be/xCxpzU7uP3E"
-    },
-    {
-     "d": "2026-12-09",
-     "kind": "Instagram",
-     "title": "1万円の福袋に定価2万円分、お店は損してる？（福袋の原価と粗利の計算）",
-     "url": "https://www.instagram.com/reel/DgtqGJCBb7g/"
-    },
-    {
-     "d": "2026-12-09",
-     "kind": "Instagram",
-     "title": "1割安く200個仕入れたら、何個売れれば得？（まとめ仕入れの値引きと利益の計算）",
-     "url": "https://www.instagram.com/reel/DgtGl0mhATw/"
     }
    ],
    "week": [
-    15,
     15,
     17,
     15,
     10,
     12,
+    10,
     0
    ]
   },
@@ -829,10 +829,15 @@
     {
      "k": "note",
      "today": 0,
-     "total": 76
+     "total": 77
     }
    ],
    "recent": [
+    {
+     "d": "2026-12-11",
+     "kind": "note",
+     "title": "133「Cookieを受け入れますか」と出るのはなぜ？"
+    },
     {
      "d": "2026-12-10",
      "kind": "note",
@@ -847,11 +852,6 @@
      "d": "2026-12-08",
      "kind": "note",
      "title": "130iPhoneの写真（HEIC）がWindowsで開けないのはなぜ？"
-    },
-    {
-     "d": "2026-12-07",
-     "kind": "note",
-     "title": "129動画1時間で何ギガ使う？"
     },
     {
      "d": "2026-11-25",
@@ -1046,15 +1046,11 @@
  "kpi": [
   {
    "id": "ig_followers",
-   "v": 5222,
-   "delta": 7,
-   "prev_d": "2026-12-09",
-   "asof": "2026-12-10",
+   "v": 5235,
+   "delta": 13,
+   "prev_d": "2026-12-10",
+   "asof": "2026-12-11",
    "series": [
-    {
-     "d": "2026-11-23",
-     "v": 4625
-    },
     {
      "d": "2026-11-24",
      "v": 4698
@@ -1106,6 +1102,10 @@
     {
      "d": "2026-12-10",
      "v": 5222
+    },
+    {
+     "d": "2026-12-11",
+     "v": 5235
     }
    ]
   },
@@ -1113,13 +1113,9 @@
    "id": "tt_followers",
    "v": 27,
    "delta": 0,
-   "prev_d": "2026-12-09",
-   "asof": "2026-12-10",
+   "prev_d": "2026-12-10",
+   "asof": "2026-12-11",
    "series": [
-    {
-     "d": "2026-11-16",
-     "v": 5447
-    },
     {
      "d": "2026-11-18",
      "v": 5446
@@ -1171,26 +1167,26 @@
     {
      "d": "2026-12-10",
      "v": 27
+    },
+    {
+     "d": "2026-12-11",
+     "v": 27
     }
    ]
   },
   {
    "id": "week_published",
-   "v": 46,
+   "v": 41,
    "breakdown": {
-    "reels": 14,
-    "shorts": 26,
+    "reels": 13,
+    "shorts": 22,
     "long": 0,
     "note": 6,
     "blog": 0,
     "tools": 0
    },
-   "asof": "2026-12-11",
+   "asof": "2026-12-12",
    "series": [
-    {
-     "d": "2026-12-05",
-     "v": 8
-    },
     {
      "d": "2026-12-06",
      "v": 10
@@ -1213,6 +1209,10 @@
     },
     {
      "d": "2026-12-11",
+     "v": 3
+    },
+    {
+     "d": "2026-12-12",
      "v": 0
     }
    ]
@@ -1220,12 +1220,8 @@
   {
    "id": "tools_total",
    "v": 32,
-   "asof": "2026-12-11",
+   "asof": "2026-12-12",
    "series": [
-    {
-     "d": "2026-11-28",
-     "v": 32
-    },
     {
      "d": "2026-11-29",
      "v": 32
@@ -1277,6 +1273,10 @@
     {
      "d": "2026-12-11",
      "v": 32
+    },
+    {
+     "d": "2026-12-12",
+     "v": 32
     }
    ]
   },
@@ -1286,6 +1286,66 @@
   }
  ],
  "activity": [
+  {
+   "t": "2026-12-11 23:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-11 21:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-11 21:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-12-11 18:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "卸値6掛けと、自分で売って手数料15%。手元に残るのはどっち？（卸と直販の利益の計算）",
+   "url": "https://youtu.be/XVGO5DxI_3Y"
+  },
+  {
+   "t": "2026-12-11 17:21",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-11 12:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "卸値6掛けと、自分で売って手数料15%。手元に残るのはどっち？（卸と直販の利益の計算）",
+   "url": "https://www.instagram.com/reel/Dgyzn_ziVKo/"
+  },
+  {
+   "t": "2026-12-11 12:19",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-11 12:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-12-11 06:17",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-11 06:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-12-11",
+   "dept": "studio",
+   "kind": "note",
+   "title": "133「Cookieを受け入れますか」と出るのはなぜ？"
+  },
   {
    "t": "2026-12-10 23:15",
    "dept": "sns",
@@ -1450,74 +1510,6 @@
    "t": "2026-12-08 17:16",
    "dept": "sns",
    "kind": "Threads"
-  },
-  {
-   "t": "2026-12-08 15:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "仕入れ700円の商品を1個なくしたら、何個売れば取り戻せる？（万引き・破損のロスと粗利の計…",
-   "url": "https://youtu.be/pkoxfBfW5Uo"
-  },
-  {
-   "t": "2026-12-08 12:53",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "仕入れ700円の商品を1個なくしたら、何個売れば取り戻せる？（万引き・破損のロスと粗利の計…",
-   "url": "https://www.instagram.com/reel/DgrFVsos82D/"
-  },
-  {
-   "t": "2026-12-08 12:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "この絵文字1つ、中身は何文字？（絵文字の文字数とデータ量）",
-   "url": "https://youtu.be/BLDVoQ0PeWg"
-  },
-  {
-   "t": "2026-12-08 12:16",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-08 12:15",
-   "dept": "sns",
-   "kind": "TikTok"
-  },
-  {
-   "t": "2026-12-08 10:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "Excelで外れ値を見つけるには？ 0が1つ多い入力ミスで、平均はどうなる？",
-   "url": "https://youtu.be/flHcYp41NqA"
-  },
-  {
-   "t": "2026-12-08 07:42",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "この絵文字1つ、中身は何文字？（絵文字の文字数とデータ量）",
-   "url": "https://www.instagram.com/reel/Dgqh2IJgxib/"
-  },
-  {
-   "t": "2026-12-08 07:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "金利が0.5%上がると、3,000万円の住宅ローンはいくら増える？（金利と返済額の計算）",
-   "url": "https://youtu.be/FCW81DtahaI"
-  },
-  {
-   "t": "2026-12-08 06:16",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-08 06:15",
-   "dept": "sns",
-   "kind": "TikTok"
-  },
-  {
-   "t": "2026-12-08",
-   "dept": "studio",
-   "kind": "note",
-   "title": "130iPhoneの写真（HEIC）がWindowsで開けないのはなぜ？"
   }
  ],
  "products": {
