@@ -1,7 +1,7 @@
 {
  "about": "EQUA HQ public data. Built automatically from published records.",
- "today": "2026-12-12",
- "built": "2026-12-12 00:20",
+ "today": "2026-12-13",
+ "built": "2026-12-13 00:17",
  "operator": [
   "Eternal Philosophy",
   "EQUA",
@@ -20,7 +20,7 @@
  ],
  "published": {
   "today": 0,
-  "total": 221,
+  "total": 222,
   "kinds_today": {
    "Blog": 0,
    "Free tools": 0,
@@ -35,7 +35,7 @@
   "kinds_all": {
    "Blog": 72,
    "Free tools": 32,
-   "note": 77,
+   "note": 78,
    "Qiita": 17,
    "Hatena": 14,
    "X": 0,
@@ -44,10 +44,6 @@
    "EQUA site": 2
   },
   "week": [
-   {
-    "d": "2026-12-06",
-    "n": 1
-   },
    {
     "d": "2026-12-07",
     "n": 1
@@ -70,18 +66,16 @@
    },
    {
     "d": "2026-12-12",
+    "n": 1
+   },
+   {
+    "d": "2026-12-13",
     "n": 0
    }
   ],
   "today_items": []
  },
  "log": [
-  {
-   "d": "11/3",
-   "t": null,
-   "kind": "note",
-   "s": "note article published: “実録Day20（有料）”"
-  },
   {
    "d": "11/3",
    "t": null,
@@ -435,6 +429,12 @@
    "t": null,
    "kind": "note",
    "s": "note article published: “133「Cookieを受け入れますか」と出るのはなぜ？”"
+  },
+  {
+   "d": "12/12",
+   "t": null,
+   "kind": "note",
+   "s": "note article published: “134ZIPに圧縮しても小さくならないのはなぜ？”"
   }
  ],
  "queue": {
@@ -722,6 +722,9 @@
  },
  "proof": {
   "daily|00:03": "done",
+  "tt_res|04:47": "done",
+  "tt_pub|06:15": "queued",
+  "tt_pub|12:15": "queued",
   "ig_reel|12:20": "queued"
  },
  "depts": [
@@ -735,13 +738,13 @@
     {
      "k": "threads",
      "today": 0,
-     "total": 185
+     "total": 190
     },
     {
      "k": "ig",
      "today": 0,
-     "total": 117,
-     "queued": 10
+     "total": 118,
+     "queued": 9
     },
     {
      "k": "x",
@@ -751,16 +754,28 @@
     {
      "k": "tiktok",
      "today": 0,
-     "total": 100
+     "total": 102
     },
     {
      "k": "yt",
      "today": 0,
-     "total": 164,
+     "total": 165,
      "queued": 0
     }
    ],
    "recent": [
+    {
+     "d": "2026-12-12",
+     "kind": "Instagram",
+     "title": "5割乗せて売っている品、何割引きまでなら赤字にならない？（値入れと値引きの計算）",
+     "url": "https://www.instagram.com/reel/Dg1YZTNPvnp/"
+    },
+    {
+     "d": "2026-12-12",
+     "kind": "YouTube",
+     "title": "5割乗せて売っている品、何割引きまでなら赤字にならない？（値入れと値引きの計算）",
+     "url": "https://youtu.be/PR-ujAk25Ws"
+    },
     {
      "d": "2026-12-11",
      "kind": "Instagram",
@@ -784,27 +799,15 @@
      "kind": "Instagram",
      "title": "原価率30%の店で3割引きセール、粗利は何%残る？（値引きと粗利の計算）",
      "url": "https://www.instagram.com/reel/DgvrbXXBWA6/"
-    },
-    {
-     "d": "2026-12-10",
-     "kind": "YouTube",
-     "title": "10個仕入れて2個捨てたら、原価はいくら上がる？（廃棄ロスと原価の計算）",
-     "url": "https://youtu.be/pB0dzWWhfL0"
-    },
-    {
-     "d": "2026-12-10",
-     "kind": "YouTube",
-     "title": "原価率30%の店で3割引きセール、粗利は何%残る？（値引きと粗利の計算）",
-     "url": "https://youtu.be/xCxpzU7uP3E"
     }
    ],
    "week": [
-    15,
     17,
     15,
     10,
     12,
     10,
+    9,
     0
    ]
   },
@@ -829,10 +832,15 @@
     {
      "k": "note",
      "today": 0,
-     "total": 77
+     "total": 78
     }
    ],
    "recent": [
+    {
+     "d": "2026-12-12",
+     "kind": "note",
+     "title": "134ZIPに圧縮しても小さくならないのはなぜ？"
+    },
     {
      "d": "2026-12-11",
      "kind": "note",
@@ -847,11 +855,6 @@
      "d": "2026-12-09",
      "kind": "note",
      "title": "131空港や駅のUSB充電が危ないと言われるのはなぜ？"
-    },
-    {
-     "d": "2026-12-08",
-     "kind": "note",
-     "title": "130iPhoneの写真（HEIC）がWindowsで開けないのはなぜ？"
     },
     {
      "d": "2026-11-25",
@@ -908,7 +911,7 @@
     },
     {
      "k": "studio_tools",
-     "total": 16
+     "total": 0
     }
    ],
    "recent": [
@@ -1046,15 +1049,11 @@
  "kpi": [
   {
    "id": "ig_followers",
-   "v": 5235,
-   "delta": 13,
-   "prev_d": "2026-12-10",
-   "asof": "2026-12-11",
+   "v": 5240,
+   "delta": 5,
+   "prev_d": "2026-12-11",
+   "asof": "2026-12-12",
    "series": [
-    {
-     "d": "2026-11-24",
-     "v": 4698
-    },
     {
      "d": "2026-11-25",
      "v": 4756
@@ -1106,6 +1105,10 @@
     {
      "d": "2026-12-11",
      "v": 5235
+    },
+    {
+     "d": "2026-12-12",
+     "v": 5240
     }
    ]
   },
@@ -1176,21 +1179,17 @@
   },
   {
    "id": "week_published",
-   "v": 41,
+   "v": 34,
    "breakdown": {
-    "reels": 13,
-    "shorts": 22,
+    "reels": 11,
+    "shorts": 17,
     "long": 0,
     "note": 6,
     "blog": 0,
     "tools": 0
    },
-   "asof": "2026-12-12",
+   "asof": "2026-12-13",
    "series": [
-    {
-     "d": "2026-12-06",
-     "v": 10
-    },
     {
      "d": "2026-12-07",
      "v": 10
@@ -1213,6 +1212,10 @@
     },
     {
      "d": "2026-12-12",
+     "v": 3
+    },
+    {
+     "d": "2026-12-13",
      "v": 0
     }
    ]
@@ -1220,12 +1223,8 @@
   {
    "id": "tools_total",
    "v": 32,
-   "asof": "2026-12-12",
+   "asof": "2026-12-13",
    "series": [
-    {
-     "d": "2026-11-29",
-     "v": 32
-    },
     {
      "d": "2026-11-30",
      "v": 32
@@ -1277,6 +1276,10 @@
     {
      "d": "2026-12-12",
      "v": 32
+    },
+    {
+     "d": "2026-12-13",
+     "v": 32
     }
    ]
   },
@@ -1286,6 +1289,61 @@
   }
  ],
  "activity": [
+  {
+   "t": "2026-12-12 23:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-12 21:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-12 21:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-12-12 18:37",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "5割乗せて売っている品、何割引きまでなら赤字にならない？（値入れと値引きの計算）",
+   "url": "https://youtu.be/PR-ujAk25Ws"
+  },
+  {
+   "t": "2026-12-12 17:25",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-12 12:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "5割乗せて売っている品、何割引きまでなら赤字にならない？（値入れと値引きの計算）",
+   "url": "https://www.instagram.com/reel/Dg1YZTNPvnp/"
+  },
+  {
+   "t": "2026-12-12 12:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-12 12:15",
+   "dept": "sns",
+   "kind": "TikTok"
+  },
+  {
+   "t": "2026-12-12 06:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-12",
+   "dept": "studio",
+   "kind": "note",
+   "title": "134ZIPに圧縮しても小さくならないのはなぜ？"
+  },
   {
    "t": "2026-12-11 23:16",
    "dept": "sns",
@@ -1455,73 +1513,18 @@
    "kind": "YouTube",
    "title": "1割安く200個仕入れたら、何個売れれば得？（まとめ仕入れの値引きと利益の計算）",
    "url": "https://youtu.be/Uh6HfnZ0miU"
-  },
-  {
-   "t": "2026-12-09 12:16",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-09 12:15",
-   "dept": "sns",
-   "kind": "TikTok"
-  },
-  {
-   "t": "2026-12-09 07:42",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "1割安く200個仕入れたら、何個売れれば得？（まとめ仕入れの値引きと利益の計算）",
-   "url": "https://www.instagram.com/reel/DgtGl0mhATw/"
-  },
-  {
-   "t": "2026-12-09 06:16",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-09",
-   "dept": "studio",
-   "kind": "note",
-   "title": "131空港や駅のUSB充電が危ないと言われるのはなぜ？"
-  },
-  {
-   "t": "2026-12-08 23:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-08 21:18",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-08 21:15",
-   "dept": "sns",
-   "kind": "TikTok"
-  },
-  {
-   "t": "2026-12-08 18:37",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "k-means法とは？ お客さんを自動でグループ分けするとき、グループの数は誰が決める？",
-   "url": "https://youtu.be/HeruY-L56Zk"
-  },
-  {
-   "t": "2026-12-08 17:16",
-   "dept": "sns",
-   "kind": "Threads"
   }
  ],
  "products": {
-  "total": 16,
+  "total": 0,
   "by_industry": [
    {
     "g": "Construction",
-    "n": 10
+    "n": 0
    },
    {
     "g": "Auto",
-    "n": 6
+    "n": 0
    }
   ]
  }
