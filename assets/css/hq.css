@@ -290,6 +290,7 @@ body.narrow .kpi .kl{flex-wrap:wrap}
 body.narrow .legend{display:none}
 body.narrow .depts{grid-template-columns:repeat(2,1fr)}
 body.narrow .kpis{display:grid;grid-template-columns:repeat(2,1fr)}
+body.narrow .kpi:last-child:nth-child(odd){grid-column:1/-1}   /* 数が奇数のとき最後の1枚を横いっぱいに */
 body.narrow .kpi .kn{font-size:22px}
 body.narrow .sched,body.narrow .logp{flex:none}
 body.narrow .slist{max-height:420px}

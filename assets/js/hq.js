@@ -32,7 +32,8 @@
     posted: function (k) { return k + ' post'; },
     kpi: {
       ig_followers: ['Instagram followers', '', 'Followers of our Instagram account, from our daily stats record.'],
-      tt_followers: ['TikTok followers', '', 'Followers of our TikTok account, from our daily stats record.'],
+      yt_views: ['YouTube total views', '', 'Total views of our YouTube channel, from the YouTube Data API (channel statistics).'],
+      yt_subs: ['YouTube subscribers', '', 'Subscribers of our YouTube channel, from the YouTube Data API (channel statistics).'],
       week_published: ['Published in last 7 days', '', 'Reels, Shorts, long videos, note articles, blog posts and free tools published in the last 7 days.'],
       tools_total: ['Free tools & demos', '', 'Free browser tools and demo pages published on our tool site (running total).'],
       jobs_today: ['Today’s scheduled jobs', '', 'Daily jobs whose time has passed, out of all jobs today. “Confirmed” counts the ones we can see in the public records.'],
@@ -40,7 +41,7 @@
     },
     br: { reels: 'Reels', shorts: 'Shorts', long: 'Long', note: 'note', blog: 'Blog', tools: 'Tools' },
     vsPrev: function (d) { return 'vs ' + d; }, confirmed: 'confirmed', hist: 'History', source: 'Source',
-    srcNums: 'Our daily social-media stats record.', srcPub: 'Our list of published pages and the posting queues.',
+    srcNums: 'Our daily social-media stats record.', srcYt: 'YouTube Data API (channel statistics), recorded once per build.', srcPub: 'Our list of published pages and the posting queues.',
     stat: { threads: 'Threads posts', ig: 'Reels published', x: 'X explainers', tiktok: 'TikTok videos', yt: 'Shorts',
       reels: 'Reels made', long: 'Long videos', note: 'note articles', tools: 'Free tools', studio_tools: 'Industry business tools',
       blog: 'Blog posts', qiita: 'Qiita articles', hatena: 'Hatena posts' },
@@ -66,7 +67,8 @@
     posted: function (k) { return k + ' 投稿'; },
     kpi: {
       ig_followers: ['Instagram フォロワー', '人', 'Instagram のフォロワー数。毎日の数字の記録から取っています。'],
-      tt_followers: ['TikTok フォロワー', '人', 'TikTok のフォロワー数。毎日の数字の記録から取っています。'],
+      yt_views: ['YouTube 総再生数', '回', 'YouTube チャンネルの総再生数。YouTube Data API のチャンネル統計から取っています。'],
+      yt_subs: ['YouTube チャンネル登録者数', '人', 'YouTube チャンネルの登録者数。YouTube Data API のチャンネル統計から取っています。'],
       week_published: ['直近7日の公開', '本', '直近7日に公開したリール・ショート・長い動画・note・ブログ・無料ツールの本数です。'],
       tools_total: ['無料ツール・見本', '本', 'ツールのサイトで公開している無料ツールと見本ページの数（累計）です。'],
       jobs_today: ['今日の定期作業', '件', '今日の定期作業のうち、時刻を過ぎた数／全体の数です。「記録で確認」は公開の記録で確かめられた数です。'],
@@ -74,7 +76,7 @@
     },
     br: { reels: 'リール', shorts: 'ショート', long: '長い動画', note: 'note', blog: 'ブログ', tools: 'ツール' },
     vsPrev: function (d) { return d + ' 比'; }, confirmed: '記録で確認', hist: '推移', source: 'もとの記録',
-    srcNums: '毎日の SNS の数字の記録。', srcPub: '公開済みページの一覧と、投稿の予約の記録。',
+    srcNums: '毎日の SNS の数字の記録。', srcYt: 'YouTube Data API のチャンネル統計（更新のたびに記録）。', srcPub: '公開済みページの一覧と、投稿の予約の記録。',
     stat: { threads: 'Threads 投稿', ig: 'リール公開', x: 'X 解説', tiktok: 'TikTok', yt: 'ショート',
       reels: 'リール制作', long: '長い動画', note: 'note 記事', tools: '無料ツール', studio_tools: '業種別の業務ツール',
       blog: 'ブログ', qiita: 'Qiita', hatena: 'はてな' },
@@ -249,7 +251,7 @@
     var box = $('kpis');
     var list = (D.kpi || []).slice();
     list.push({ id: 'queued', client: true });
-    var colors = { ig_followers: '#f0a5c8', tt_followers: '#5cc8ff', week_published: '#e6c77a', tools_total: '#4ade80', jobs_today: '#e6c77a', queued: '#a78bfa' };
+    var colors = { ig_followers: '#f0a5c8', yt_views: '#ff6b6b', yt_subs: '#5cc8ff', week_published: '#e6c77a', tools_total: '#4ade80', jobs_today: '#e6c77a', queued: '#a78bfa' };
     list.forEach(function (k) {
       var lab = L.kpi[k.id];
       if (!lab) return;
@@ -979,7 +981,7 @@
       Object.keys(k.breakdown).forEach(function (x) { var cc = h('div', null, null, g); h('b', null, k.breakdown[x], cc); h('span', null, L.br[x], cc); });
     }
     h('h3', null, L.source, body);
-    h('p', null, (k.id === 'ig_followers' || k.id === 'tt_followers') ? L.srcNums : L.srcPub, body);
+    h('p', null, k.id === 'ig_followers' ? L.srcNums : (k.id === 'yt_views' || k.id === 'yt_subs') ? L.srcYt : L.srcPub, body);
     if (k.asof) h('p', 'note', L.asOf + k.asof, body);
   }
 
