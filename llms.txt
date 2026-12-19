@@ -1,0 +1,34 @@
+# EQUA
+
+> EQUA is a brand operated by Eternal Philosophy (Shibuya, Tokyo, Japan). It builds business tools around the way a company works: spreadsheet automation in Excel, VBA and Google Apps Script, quote and invoice tools, deadline tracking and CSV clean-up. It also publishes free browser tools, industry studio samples, Kindle e-books (Japanese) and English spreadsheet templates and offline tools sold on Etsy and Gumroad. MisaNeco Works is the name EQUA uses for its social media and YouTube accounts and for product sales.
+
+Brand order: Eternal Philosophy (operator) > EQUA (brand) > MisaNeco Works (name used for accounts and product sales).
+
+## Japanese pages
+
+- [Top](https://equaglobal.com/): what EQUA does and how to request a custom tool
+- [Custom tools (ご相談)](https://equaglobal.com/service.html): what we build, how a request works, pricing (custom work from ¥30,000, tax excluded)
+- [Free tools (無料ツール)](https://equaglobal.com/tools.html): prorating, construction schedules (working days), payment due dates, construction quantities, profit margin and more
+- [Products (商品)](https://equaglobal.com/products.html): 7 Kindle e-books and English templates and tools, with prices checked on each store
+- [About](https://equaglobal.com/about.html)
+- [Company information (運営者情報)](https://equaglobal.com/company.html)
+
+## English pages
+
+- [Home](https://equaglobal.com/en/)
+- [Products](https://equaglobal.com/en/products.html): Schedule C bookkeeping, rental property tracker, wedding payment tracker, Trading Studio (trading journal) and address label tools on Etsy and Gumroad
+- [Free tools](https://equaglobal.com/en/tools.html): working days, invoice due dates, freelance rates, record retention, prorated rent, job profit, position size
+- [Guides](https://equaglobal.com/en/blog.html)
+- [Custom tools](https://equaglobal.com/en/service.html)
+- [Company](https://equaglobal.com/en/company.html)
+
+## Free tools and samples
+
+- [Free tool site](https://tools.equaglobal.com/)
+- [Industry studios (sample apps)](https://tools.equaglobal.com/studio/): construction, auto repair shops, accounting and office work, real estate, freelancers; data stays in the browser
+- [Trading Studio sample](https://tools.equaglobal.com/studio/trading/)
+
+## Contact
+
+- Email: contact@equaglobal.com
+- LINE: https://line.me/R/ti/p/@736dykzx

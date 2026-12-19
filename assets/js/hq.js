@@ -43,7 +43,7 @@
     vsPrev: function (d) { return 'vs ' + d; }, confirmed: 'confirmed', hist: 'History', source: 'Source',
     srcNums: 'Our daily social-media stats record.', srcYt: 'YouTube Data API (channel statistics), recorded once per build.', srcPub: 'Our list of published pages and the posting queues.',
     stat: { threads: 'Threads posts', ig: 'Reels published', x: 'X explainers', tiktok: 'TikTok videos', yt: 'Shorts',
-      reels: 'Reels made', long: 'Long videos', note: 'note articles', tools: 'Free tools', studio_tools: 'Industry business tools',
+      reels: 'Reels made', long: 'Long videos', note: 'note articles', tools: 'Free tools', studio_tools: 'Industry studios',
       blog: 'Blog posts', qiita: 'Qiita articles', hatena: 'Hatena posts' },
     open: 'Open', scan: 'Tracing', legendNow: 'now', titleOf: function (n) { return n; }
   } : {
@@ -78,7 +78,7 @@
     vsPrev: function (d) { return d + ' 比'; }, confirmed: '記録で確認', hist: '推移', source: 'もとの記録',
     srcNums: '毎日の SNS の数字の記録。', srcYt: 'YouTube Data API のチャンネル統計（更新のたびに記録）。', srcPub: '公開済みページの一覧と、投稿の予約の記録。',
     stat: { threads: 'Threads 投稿', ig: 'リール公開', x: 'X 解説', tiktok: 'TikTok', yt: 'ショート',
-      reels: 'リール制作', long: '長い動画', note: 'note 記事', tools: '無料ツール', studio_tools: '業種別の業務ツール',
+      reels: 'リール制作', long: '長い動画', note: 'note 記事', tools: '無料ツール', studio_tools: '業種別スタジオ',
       blog: 'ブログ', qiita: 'Qiita', hatena: 'はてな' },
     open: '開く', scan: '走査', legendNow: '現在', titleOf: function (n) { return n; }
   };

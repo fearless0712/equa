@@ -1,7 +1,7 @@
 {
  "about": "EQUA HQ public data. Built automatically from published records.",
  "today": "2026-12-20",
- "built": "2026-12-20 00:37",
+ "built": "2026-12-20 03:50",
  "operator": [
   "Eternal Philosophy",
   "EQUA",
@@ -482,33 +482,6 @@
   ],
   "jobs": [
    {
-    "id": "line",
-    "dept": "biz",
-    "ja": "LINEの新着確認",
-    "en": "Check new LINE messages",
-    "times": [
-     "07:27",
-     "08:27",
-     "09:27",
-     "10:27",
-     "11:27",
-     "12:27",
-     "13:27",
-     "14:27",
-     "15:27",
-     "16:27",
-     "17:27",
-     "18:27",
-     "19:27",
-     "20:27",
-     "21:27",
-     "22:27",
-     "23:27"
-    ],
-    "days": null,
-    "proof": null
-   },
-   {
     "id": "daily",
     "dept": "admin",
     "ja": "日次の集計と司令塔の更新",
@@ -557,8 +530,8 @@
    {
     "id": "yt_res",
     "dept": "sns",
-    "ja": "YouTubeショートの予約（5本）",
-    "en": "Schedule YouTube Shorts (5)",
+    "ja": "YouTubeショートの予約",
+    "en": "Schedule YouTube Shorts",
     "times": [
      "05:47"
     ],
@@ -571,11 +544,7 @@
     "ja": "YouTubeショート 公開",
     "en": "YouTube Short goes live",
     "times": [
-     "07:37",
-     "10:37",
-     "12:37",
-     "15:37",
-     "18:37"
+     "18:30"
     ],
     "days": null,
     "proof": "yt"
@@ -612,9 +581,7 @@
     "ja": "Instagramリール",
     "en": "Instagram Reel",
     "times": [
-     "07:20",
-     "12:20",
-     "20:20"
+     "12:20"
     ],
     "days": null,
     "proof": "ig"
@@ -643,18 +610,6 @@
     "proof": "pr"
    },
    {
-    "id": "scout",
-    "dept": "biz",
-    "ja": "案件の巡回",
-    "en": "Project scouting",
-    "times": [
-     "13:47",
-     "19:47"
-    ],
-    "days": null,
-    "proof": null
-   },
-   {
     "id": "sns_stats",
     "dept": "admin",
     "ja": "SNSの数字の集計",
@@ -680,25 +635,12 @@
     "proof": null
    },
    {
-    "id": "long_pub",
-    "dept": "studio",
-    "ja": "長い動画 公開",
-    "en": "Long video goes live",
-    "times": [
-     "18:07"
-    ],
-    "days": [
-     3
-    ],
-    "proof": "yt_long"
-   },
-   {
     "id": "long_pub2",
     "dept": "studio",
     "ja": "長い動画 公開",
     "en": "Long video goes live",
     "times": [
-     "10:07"
+     "10:00"
     ],
     "days": [
      0
@@ -723,7 +665,7 @@
  "proof": {
   "daily|00:03": "done",
   "ig_reel|12:20": "queued",
-  "long_pub2|10:07": "queued"
+  "long_pub2|10:00": "queued"
  },
  "depts": [
   {
@@ -881,8 +823,8 @@
    "id": "biz",
    "ja": "営業部",
    "en": "Sales",
-   "sub_ja": "問い合わせ・案件の巡回と応募",
-   "sub_en": "Inquiries · project scouting",
+   "sub_ja": "制作のご相談・問い合わせの対応",
+   "sub_en": "Custom work requests · inquiries",
    "stats": [],
    "recent": [],
    "week": [
@@ -909,7 +851,7 @@
     },
     {
      "k": "studio_tools",
-     "total": 0
+     "total": 6
     }
    ],
    "recent": [
@@ -1112,8 +1054,8 @@
   },
   {
    "id": "yt_views",
-   "v": 177586,
-   "delta": 640,
+   "v": 178094,
+   "delta": 1148,
    "prev_d": "2026-12-19",
    "asof": "2026-12-20",
    "series": [
@@ -1135,7 +1077,7 @@
     },
     {
      "d": "2026-12-20",
-     "v": 177586
+     "v": 178094
     }
    ]
   },
@@ -1511,15 +1453,31 @@
   }
  ],
  "products": {
-  "total": 0,
+  "total": 6,
   "by_industry": [
    {
+    "g": "Freelance",
+    "n": 1
+   },
+   {
+    "g": "Real estate",
+    "n": 1
+   },
+   {
+    "g": "Accounting",
+    "n": 1
+   },
+   {
     "g": "Construction",
-    "n": 0
+    "n": 1
    },
    {
     "g": "Auto",
-    "n": 0
+    "n": 1
+   },
+   {
+    "g": "Trading",
+    "n": 1
    }
   ]
  }
