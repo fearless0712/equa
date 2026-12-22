@@ -1,7 +1,7 @@
 {
  "about": "EQUA HQ public data. Built automatically from published records.",
- "today": "2026-12-22",
- "built": "2026-12-22 00:37",
+ "today": "2026-12-23",
+ "built": "2026-12-23 00:38",
  "operator": [
   "Eternal Philosophy",
   "EQUA",
@@ -20,7 +20,7 @@
  ],
  "published": {
   "today": 0,
-  "total": 229,
+  "total": 230,
   "kinds_today": {
    "Blog": 0,
    "Free tools": 0,
@@ -35,7 +35,7 @@
   "kinds_all": {
    "Blog": 72,
    "Free tools": 32,
-   "note": 85,
+   "note": 86,
    "Qiita": 17,
    "Hatena": 14,
    "X": 0,
@@ -44,10 +44,6 @@
    "EQUA site": 2
   },
   "week": [
-   {
-    "d": "2026-12-16",
-    "n": 0
-   },
    {
     "d": "2026-12-17",
     "n": 1
@@ -70,18 +66,16 @@
    },
    {
     "d": "2026-12-22",
+    "n": 1
+   },
+   {
+    "d": "2026-12-23",
     "n": 0
    }
   ],
   "today_items": []
  },
  "log": [
-  {
-   "d": "11/4",
-   "t": null,
-   "kind": "note",
-   "s": "note article published: “加重平均（SUMPRODUCT）”"
-  },
   {
    "d": "11/4",
    "t": null,
@@ -435,6 +429,12 @@
    "t": null,
    "kind": "note",
    "s": "note article published: “パソコンやスマホは再起動すると直るのはなぜ？”"
+  },
+  {
+   "d": "12/22",
+   "t": null,
+   "kind": "note",
+   "s": "note article published: “ワイヤレスイヤホンで動画の音がずれるのはなぜ？”"
   }
  ],
  "queue": {
@@ -664,6 +664,7 @@
  },
  "proof": {
   "daily|00:03": "done",
+  "yt_res|05:47": "done",
   "ig_reel|12:20": "queued"
  },
  "depts": [
@@ -677,13 +678,13 @@
     {
      "k": "threads",
      "today": 0,
-     "total": 223
+     "total": 228
     },
     {
      "k": "ig",
      "today": 0,
-     "total": 127,
-     "queued": 6
+     "total": 128,
+     "queued": 5
     },
     {
      "k": "x",
@@ -698,11 +699,23 @@
     {
      "k": "yt",
      "today": 0,
-     "total": 175,
-     "queued": 0
+     "total": 176,
+     "queued": 2
     }
    ],
    "recent": [
+    {
+     "d": "2026-12-22",
+     "kind": "Instagram",
+     "title": "予約の2割が来ないお店、20席を埋めるには何人まで受ける？（予約とキャンセルの計算）",
+     "url": "https://www.instagram.com/reel/DhPIaSPo2tX/"
+    },
+    {
+     "d": "2026-12-22",
+     "kind": "YouTube",
+     "title": "予約の2割が来ないお店、20席を埋めるには何人まで受ける？（予約とキャンセルの計算）",
+     "url": "https://youtu.be/I2zXznRslxw"
+    },
     {
      "d": "2026-12-21",
      "kind": "Instagram",
@@ -726,25 +739,13 @@
      "kind": "YouTube",
      "title": "1,000円のランチ、お店に残るのはいくら？（飲食店の原価と利益の計算）",
      "url": "https://youtu.be/UaO6Yt50VFA"
-    },
-    {
-     "d": "2026-12-19",
-     "kind": "Instagram",
-     "title": "手数料10%と、月額7,000円＋決済3%、月の売上いくらで同じ？（販売手数料プランの計算）",
-     "url": "https://www.instagram.com/reel/DhHZ-h6B4Vt/"
-    },
-    {
-     "d": "2026-12-19",
-     "kind": "YouTube",
-     "title": "手数料10%と、月額7,000円＋決済3%、月の売上いくらで同じ？（販売手数料プランの計算）",
-     "url": "https://youtu.be/Tp18cOZaNHM"
     }
    ],
    "week": [
-    5,
     7,
     2,
     4,
+    7,
     7,
     7,
     0
@@ -766,15 +767,20 @@
      "k": "long",
      "today": 0,
      "total": 11,
-     "queued": 0
+     "queued": 1
     },
     {
      "k": "note",
      "today": 0,
-     "total": 85
+     "total": 86
     }
    ],
    "recent": [
+    {
+     "d": "2026-12-22",
+     "kind": "note",
+     "title": "ワイヤレスイヤホンで動画の音がずれるのはなぜ？"
+    },
     {
      "d": "2026-12-21",
      "kind": "note",
@@ -797,11 +803,6 @@
      "title": "パスワードを打たないログイン「パスキー」が偽サイトに強いのはなぜ？"
     },
     {
-     "d": "2026-12-18",
-     "kind": "note",
-     "title": "飛行機で機内モードにするのはなぜ？"
-    },
-    {
      "d": "2026-12-13",
      "kind": "YouTube",
      "title": "もしも油田",
@@ -809,11 +810,11 @@
     }
    ],
    "week": [
-    0,
     1,
     1,
     1,
     2,
+    1,
     1,
     0
    ]
@@ -1053,10 +1054,10 @@
   },
   {
    "id": "yt_views",
-   "v": 180463,
-   "delta": 2369,
-   "prev_d": "2026-12-20",
-   "asof": "2026-12-22",
+   "v": 181474,
+   "delta": 1011,
+   "prev_d": "2026-12-22",
+   "asof": "2026-12-23",
    "series": [
     {
      "d": "2026-12-14",
@@ -1081,15 +1082,19 @@
     {
      "d": "2026-12-22",
      "v": 180463
+    },
+    {
+     "d": "2026-12-23",
+     "v": 181474
     }
    ]
   },
   {
    "id": "yt_subs",
-   "v": 233,
-   "delta": 1,
-   "prev_d": "2026-12-20",
-   "asof": "2026-12-22",
+   "v": 236,
+   "delta": 3,
+   "prev_d": "2026-12-22",
+   "asof": "2026-12-23",
    "series": [
     {
      "d": "2026-12-14",
@@ -1114,26 +1119,26 @@
     {
      "d": "2026-12-22",
      "v": 233
+    },
+    {
+     "d": "2026-12-23",
+     "v": 236
     }
    ]
   },
   {
    "id": "week_published",
-   "v": 18,
+   "v": 19,
    "breakdown": {
     "reels": 6,
     "shorts": 6,
     "long": 1,
-    "note": 5,
+    "note": 6,
     "blog": 0,
     "tools": 0
    },
-   "asof": "2026-12-22",
+   "asof": "2026-12-23",
    "series": [
-    {
-     "d": "2026-12-16",
-     "v": 2
-    },
     {
      "d": "2026-12-17",
      "v": 3
@@ -1156,6 +1161,10 @@
     },
     {
      "d": "2026-12-22",
+     "v": 3
+    },
+    {
+     "d": "2026-12-23",
      "v": 0
     }
    ]
@@ -1163,12 +1172,8 @@
   {
    "id": "tools_total",
    "v": 32,
-   "asof": "2026-12-22",
+   "asof": "2026-12-23",
    "series": [
-    {
-     "d": "2026-12-09",
-     "v": 32
-    },
     {
      "d": "2026-12-10",
      "v": 32
@@ -1220,6 +1225,10 @@
     {
      "d": "2026-12-22",
      "v": 32
+    },
+    {
+     "d": "2026-12-23",
+     "v": 32
     }
    ]
   },
@@ -1229,6 +1238,51 @@
   }
  ],
  "activity": [
+  {
+   "t": "2026-12-22 23:18",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-22 21:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-22 18:30",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "予約の2割が来ないお店、20席を埋めるには何人まで受ける？（予約とキャンセルの計算）",
+   "url": "https://youtu.be/I2zXznRslxw"
+  },
+  {
+   "t": "2026-12-22 17:15",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-22 12:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "予約の2割が来ないお店、20席を埋めるには何人まで受ける？（予約とキャンセルの計算）",
+   "url": "https://www.instagram.com/reel/DhPIaSPo2tX/"
+  },
+  {
+   "t": "2026-12-22 12:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-22 06:20",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-22",
+   "dept": "studio",
+   "kind": "note",
+   "title": "ワイヤレスイヤホンで動画の音がずれるのはなぜ？"
+  },
   {
    "t": "2026-12-21 23:17",
    "dept": "sns",
@@ -1413,51 +1467,6 @@
   },
   {
    "t": "2026-12-17 06:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-17",
-   "dept": "studio",
-   "kind": "note",
-   "title": "手袋をするとスマホが反応しないのはなぜ？"
-  },
-  {
-   "t": "2026-12-16 21:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-16 18:30",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "返品が1割あると、もうけは何%減る？（ネット販売の返品と送料の計算）",
-   "url": "https://youtu.be/U3WLihajzj4"
-  },
-  {
-   "t": "2026-12-16 12:22",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "返品が1割あると、もうけは何%減る？（ネット販売の返品と送料の計算）",
-   "url": "https://www.instagram.com/reel/Dg_oICTsiBY/"
-  },
-  {
-   "t": "2026-12-16 12:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-16 06:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-15 23:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-15 21:15",
    "dept": "sns",
    "kind": "Threads"
   }
