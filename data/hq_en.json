@@ -1,7 +1,7 @@
 {
  "about": "EQUA HQ public data. Built automatically from published records.",
- "today": "2026-12-24",
- "built": "2026-12-24 00:41",
+ "today": "2026-12-25",
+ "built": "2026-12-25 00:35",
  "operator": [
   "Eternal Philosophy",
   "EQUA",
@@ -45,10 +45,6 @@
   },
   "week": [
    {
-    "d": "2026-12-18",
-    "n": 1
-   },
-   {
     "d": "2026-12-19",
     "n": 1
    },
@@ -70,6 +66,10 @@
    },
    {
     "d": "2026-12-24",
+    "n": 0
+   },
+   {
+    "d": "2026-12-25",
     "n": 0
    }
   ],
@@ -677,13 +677,13 @@
     {
      "k": "threads",
      "today": 0,
-     "total": 233
+     "total": 238
     },
     {
      "k": "ig",
      "today": 0,
-     "total": 129,
-     "queued": 4
+     "total": 130,
+     "queued": 5
     },
     {
      "k": "x",
@@ -693,16 +693,34 @@
     {
      "k": "tiktok",
      "today": 0,
-     "total": 107
+     "total": 110
     },
     {
      "k": "yt",
      "today": 0,
-     "total": 178,
+     "total": 179,
      "queued": 0
     }
    ],
    "recent": [
+    {
+     "d": "2026-12-24",
+     "kind": "Instagram",
+     "title": "10MBの写真をメールで送ると、送るデータは何MB？（添付ファイルの大きさ）",
+     "url": "https://www.instagram.com/reel/DhUR9yDBFMe/"
+    },
+    {
+     "d": "2026-12-24",
+     "kind": "YouTube",
+     "title": "10MBの写真をメールで送ると、送るデータは何MB？（添付ファイルの大きさ）",
+     "url": "https://youtu.be/8ZLxdJcMLWM"
+    },
+    {
+     "d": "2026-12-24",
+     "kind": "YouTube",
+     "title": "1,000枚から1枚、何回で見つかる？",
+     "url": "https://youtu.be/AkakOY1ZiLs"
+    },
     {
      "d": "2026-12-23",
      "kind": "Instagram",
@@ -720,33 +738,15 @@
      "kind": "Instagram",
      "title": "予約の2割が来ないお店、20席を埋めるには何人まで受ける？（予約とキャンセルの計算）",
      "url": "https://www.instagram.com/reel/DhPIaSPo2tX/"
-    },
-    {
-     "d": "2026-12-22",
-     "kind": "YouTube",
-     "title": "予約の2割が来ないお店、20席を埋めるには何人まで受ける？（予約とキャンセルの計算）",
-     "url": "https://youtu.be/I2zXznRslxw"
-    },
-    {
-     "d": "2026-12-21",
-     "kind": "Instagram",
-     "title": "在庫が1か月で売れる店と3か月の店、1年のもうけは何倍ちがう？（在庫回転の計算）",
-     "url": "https://www.instagram.com/reel/DhMjjzfAxyO/"
-    },
-    {
-     "d": "2026-12-21",
-     "kind": "YouTube",
-     "title": "在庫が1か月で売れる店と3か月の店、1年のもうけは何倍ちがう？（在庫回転の計算）",
-     "url": "https://youtu.be/w-J-lOq8x-s"
     }
    ],
    "week": [
-    2,
     4,
     7,
     7,
     7,
     8,
+    11,
     0
    ]
   },
@@ -760,7 +760,7 @@
     {
      "k": "reels",
      "today": 0,
-     "total": 133
+     "total": 135
     },
     {
      "k": "long",
@@ -810,11 +810,11 @@
    ],
    "week": [
     1,
-    1,
     2,
     1,
     1,
     1,
+    0,
     0
    ]
   },
@@ -988,15 +988,11 @@
  "kpi": [
   {
    "id": "ig_followers",
-   "v": 5431,
-   "delta": 64,
-   "prev_d": "2026-12-22",
-   "asof": "2026-12-23",
+   "v": 5457,
+   "delta": 26,
+   "prev_d": "2026-12-23",
+   "asof": "2026-12-25",
    "series": [
-    {
-     "d": "2026-12-07",
-     "v": 5179
-    },
     {
      "d": "2026-12-08",
      "v": 5197
@@ -1048,15 +1044,19 @@
     {
      "d": "2026-12-23",
      "v": 5431
+    },
+    {
+     "d": "2026-12-25",
+     "v": 5457
     }
    ]
   },
   {
    "id": "yt_views",
-   "v": 182240,
-   "delta": 766,
-   "prev_d": "2026-12-23",
-   "asof": "2026-12-24",
+   "v": 181943,
+   "delta": -297,
+   "prev_d": "2026-12-24",
+   "asof": "2026-12-25",
    "series": [
     {
      "d": "2026-12-14",
@@ -1089,15 +1089,19 @@
     {
      "d": "2026-12-24",
      "v": 182240
+    },
+    {
+     "d": "2026-12-25",
+     "v": 181943
     }
    ]
   },
   {
    "id": "yt_subs",
-   "v": 237,
-   "delta": 1,
-   "prev_d": "2026-12-23",
-   "asof": "2026-12-24",
+   "v": 243,
+   "delta": 6,
+   "prev_d": "2026-12-24",
+   "asof": "2026-12-25",
    "series": [
     {
      "d": "2026-12-14",
@@ -1130,6 +1134,10 @@
     {
      "d": "2026-12-24",
      "v": 237
+    },
+    {
+     "d": "2026-12-25",
+     "v": 243
     }
    ]
   },
@@ -1138,18 +1146,14 @@
    "v": 20,
    "breakdown": {
     "reels": 6,
-    "shorts": 7,
+    "shorts": 8,
     "long": 2,
-    "note": 5,
+    "note": 4,
     "blog": 0,
     "tools": 0
    },
-   "asof": "2026-12-24",
+   "asof": "2026-12-25",
    "series": [
-    {
-     "d": "2026-12-18",
-     "v": 3
-    },
     {
      "d": "2026-12-19",
      "v": 3
@@ -1172,6 +1176,10 @@
     },
     {
      "d": "2026-12-24",
+     "v": 3
+    },
+    {
+     "d": "2026-12-25",
      "v": 0
     }
    ]
@@ -1179,12 +1187,8 @@
   {
    "id": "tools_total",
    "v": 32,
-   "asof": "2026-12-24",
+   "asof": "2026-12-25",
    "series": [
-    {
-     "d": "2026-12-11",
-     "v": 32
-    },
     {
      "d": "2026-12-12",
      "v": 32
@@ -1236,6 +1240,10 @@
     {
      "d": "2026-12-24",
      "v": 32
+    },
+    {
+     "d": "2026-12-25",
+     "v": 32
     }
    ]
   },
@@ -1245,6 +1253,70 @@
   }
  ],
  "activity": [
+  {
+   "t": "2026-12-24 23:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-24 21:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-24 21:15",
+   "dept": "sns",
+   "kind": "TikTok",
+   "title": "商品のバーコードの下にある13けたの数字。最後の1けたは何のため？"
+  },
+  {
+   "t": "2026-12-24 18:30",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "10MBの写真をメールで送ると、送るデータは何MB？（添付ファイルの大きさ）",
+   "url": "https://youtu.be/8ZLxdJcMLWM"
+  },
+  {
+   "t": "2026-12-24 17:20",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-24 12:52",
+   "dept": "sns",
+   "kind": "Instagram",
+   "title": "10MBの写真をメールで送ると、送るデータは何MB？（添付ファイルの大きさ）",
+   "url": "https://www.instagram.com/reel/DhUR9yDBFMe/"
+  },
+  {
+   "t": "2026-12-24 12:18",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-24 12:15",
+   "dept": "sns",
+   "kind": "TikTok",
+   "title": "USB 2.0と3.0は何倍速い？ 速さの数字とケーブルの見分け方"
+  },
+  {
+   "t": "2026-12-24 06:16",
+   "dept": "sns",
+   "kind": "Threads"
+  },
+  {
+   "t": "2026-12-24 06:15",
+   "dept": "sns",
+   "kind": "TikTok",
+   "title": "CSVが文字化けする本当の理由。"
+  },
+  {
+   "t": "2026-12-24 02:44",
+   "dept": "sns",
+   "kind": "YouTube",
+   "title": "1,000枚から1枚、何回で見つかる？",
+   "url": "https://youtu.be/AkakOY1ZiLs"
+  },
   {
    "t": "2026-12-23 23:15",
    "dept": "sns",
@@ -1409,74 +1481,6 @@
    "t": "2026-12-20 17:16",
    "dept": "sns",
    "kind": "Threads"
-  },
-  {
-   "t": "2026-12-20 12:52",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "1,000円のランチ、お店に残るのはいくら？（飲食店の原価と利益の計算）",
-   "url": "https://www.instagram.com/reel/DhJ-xM1NXBP/"
-  },
-  {
-   "t": "2026-12-20 12:16",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-20 10:00",
-   "dept": "studio",
-   "kind": "YouTube",
-   "long": true,
-   "title": "もしも北方領土",
-   "url": "https://youtu.be/FF7HOjtLyTs"
-  },
-  {
-   "t": "2026-12-20 06:16",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-20",
-   "dept": "studio",
-   "kind": "note",
-   "title": "シークレットモードでも、見たサイトが知られることがあるのはなぜ？"
-  },
-  {
-   "t": "2026-12-19 23:16",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-19 21:15",
-   "dept": "sns",
-   "kind": "Threads"
-  },
-  {
-   "t": "2026-12-19 18:30",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "手数料10%と、月額7,000円＋決済3%、月の売上いくらで同じ？（販売手数料プランの計算）",
-   "url": "https://youtu.be/Tp18cOZaNHM"
-  },
-  {
-   "t": "2026-12-19 12:52",
-   "dept": "sns",
-   "kind": "Instagram",
-   "title": "手数料10%と、月額7,000円＋決済3%、月の売上いくらで同じ？（販売手数料プランの計算）",
-   "url": "https://www.instagram.com/reel/DhHZ-h6B4Vt/"
-  },
-  {
-   "t": "2026-12-19",
-   "dept": "studio",
-   "kind": "note",
-   "title": "パスワードを打たないログイン「パスキー」が偽サイトに強いのはなぜ？"
-  },
-  {
-   "t": "2026-12-18 18:30",
-   "dept": "sns",
-   "kind": "YouTube",
-   "title": "3,000円以上で送料無料、注文額が1.5倍になっても得？（お店側の送料無料の計算）",
-   "url": "https://youtu.be/Gdn-vTHm_4c"
   }
  ],
  "products": {
