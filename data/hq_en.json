@@ -1,7 +1,7 @@
 {
  "about": "EQUA HQ public data. Built automatically from published records.",
  "today": "2026-12-27",
- "built": "2026-12-27 00:33",
+ "built": "2026-12-27 03:47",
  "operator": [
   "Eternal Philosophy",
   "EQUA",
@@ -698,7 +698,7 @@
     {
      "k": "yt",
      "today": 0,
-     "total": 181,
+     "total": 179,
      "queued": 0
     }
    ],
@@ -765,7 +765,7 @@
     {
      "k": "long",
      "today": 0,
-     "total": 12,
+     "total": 11,
      "queued": 0
     },
     {
@@ -775,12 +775,6 @@
     }
    ],
    "recent": [
-    {
-     "d": "2026-12-23",
-     "kind": "YouTube",
-     "title": "FF7HOjtLyTs とは別の動画",
-     "url": "https://youtu.be/QXUFZLecbiU"
-    },
     {
      "d": "2026-12-22",
      "kind": "note",
@@ -806,12 +800,18 @@
      "d": "2026-12-19",
      "kind": "note",
      "title": "パスワードを打たないログイン「パスキー」が偽サイトに強いのはなぜ？"
+    },
+    {
+     "d": "2026-12-13",
+     "kind": "YouTube",
+     "title": "もしも油田",
+     "url": "https://youtu.be/sae4W8EDBIg"
     }
    ],
    "week": [
     1,
     1,
-    1,
+    0,
     0,
     0,
     0,
@@ -1159,11 +1159,11 @@
   },
   {
    "id": "week_published",
-   "v": 17,
+   "v": 16,
    "breakdown": {
     "reels": 6,
     "shorts": 8,
-    "long": 1,
+    "long": 0,
     "note": 2,
     "blog": 0,
     "tools": 0
@@ -1180,7 +1180,7 @@
     },
     {
      "d": "2026-12-23",
-     "v": 4
+     "v": 3
     },
     {
      "d": "2026-12-24",
@@ -1486,15 +1486,12 @@
    "url": "https://youtu.be/AWczEleuDQc"
   },
   {
-   "t": "2026-12-23 07:30",
-   "dept": "studio",
-   "kind": "YouTube",
-   "long": true,
-   "title": "FF7HOjtLyTs とは別の動画",
-   "url": "https://youtu.be/QXUFZLecbiU"
+   "t": "2026-12-23 06:16",
+   "dept": "sns",
+   "kind": "Threads"
   },
   {
-   "t": "2026-12-23 06:16",
+   "t": "2026-12-22 23:18",
    "dept": "sns",
    "kind": "Threads"
   }
