@@ -17,7 +17,7 @@ Brand order: Eternal Philosophy (operator) > EQUA (brand) > MisaNeco Works (name
 ## English pages
 
 - [Home](https://equaglobal.com/en/)
-- [Products](https://equaglobal.com/en/products.html): Schedule C bookkeeping, rental property tracker, wedding payment tracker, Trading Studio (trading journal) and address label tools on Etsy and Gumroad
+- [Products](https://equaglobal.com/en/products.html): Schedule C bookkeeping, rental property tracker, wedding planning spreadsheet, wedding payment tracker, Trading Studio (trading journal) and address label tools on Etsy and Gumroad
 - [Free tools](https://equaglobal.com/en/tools.html): working days, invoice due dates, freelance rates, record retention, prorated rent, job profit, position size
 - [Guides](https://equaglobal.com/en/blog.html)
 - [Custom tools](https://equaglobal.com/en/service.html)
